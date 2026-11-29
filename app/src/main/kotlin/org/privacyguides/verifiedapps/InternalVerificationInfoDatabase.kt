@@ -379,10 +379,28 @@ val internalVerificationInfoDatabase = setOf(
         listOf(
             Hashes(
                 listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "5A:22:C1:83:47:54:05:F5:49:C4:EB:9F:B2:6C:2E:93:A3:EF:9C:57:66:15:0A:7A:F3:8C:8D:3F:E5:15:CC:D6"
+                ),
+                false
+            ),
+            Hashes(
+                listOf(
                     Source.DIRECT_APK_LINK
                 ),
                 listOf(
                     "86:C5:C4:55:DF:AF:49:85:92:3A:8F:35:AD:B3:1D:0C:9E:0B:95:7D:7F:94:C2:D2:AF:6A:24:38:AA:96:00:20"
+                ),
+                false
+            ),
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "FA:8B:43:95:F4:A6:47:71:A0:53:D1:C7:57:73:5F:A2:30:13:74:F5:3D:58:0D:D1:75:AA:F7:A1:35:72:9C:BF"
                 ),
                 false
             )
@@ -497,6 +515,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "AC:B5:ED:DB:B1:BB:C2:D3:CD:12:57:76:EE:BA:B3:45:C0:83:C9:2B:9D:B7:F4:A3:3E:55:F5:D1:39:DD:04:48"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "app.cliphistory",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "EF:13:47:2A:27:1F:18:7F:BC:FB:3F:EC:C1:86:A5:AF:A0:41:BF:1A:25:67:CA:A1:66:C8:2F:8E:B5:45:9C:82"
                 ),
                 false
             )
@@ -1100,6 +1132,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "app.ninesevennine.twofactorauthenticator",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "E5:B2:8E:A1:E0:51:C2:32:DE:A9:4C:27:C0:59:2E:2C:00:2D:17:C5:CA:81:78:8B:51:30:6D:60:8A:FE:52:C5"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "app.ninesevennine.twofactorauthenticator.accrescent",
         listOf(
             Hashes(
@@ -1123,6 +1170,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "A2:BD:5F:24:43:FD:4B:43:A0:39:B7:3E:BE:25:4F:EB:BC:7E:B5:7A:29:93:DF:F5:41:DE:52:C5:2E:58:81:49"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "app.omnitext",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "76:4E:7E:C3:7F:86:86:52:88:D4:82:60:95:D4:C6:49:01:0D:91:16:53:FD:00:BA:01:6E:03:7E:5A:66:32:61"
                 ),
                 false
             )
@@ -1222,6 +1284,23 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "app.plugbrain.android",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID,
+                    Source.FDROID_IZZYONDROID,
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "77:6D:FA:A2:4E:83:16:22:5B:D4:A1:CA:A0:0C:FD:FD:D8:7B:EB:17:57:1E:5B:34:69:CF:DB:92:45:3D:4B:A9"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "app.podiumpodcasts.podium",
         listOf(
             Hashes(
@@ -1304,6 +1383,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "E9:0C:58:22:94:67:37:8A:AA:50:46:33:39:69:FE:9A:19:9D:77:16:B8:86:3F:D1:42:27:B6:10:64:D3:AF:7C"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "app.scrubby.scrubby",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "01:1E:E1:A6:E4:E5:EC:D6:75:F6:7F:BF:3D:78:AD:82:61:4A:7A:7A:3F:24:ED:71:CC:9C:41:71:54:A0:F0:FD"
                 ),
                 false
             )
@@ -1767,6 +1861,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "at.krixec.rosary",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "42:40:B3:61:79:8A:B0:66:52:43:4A:FF:00:68:50:39:B5:D4:54:A7:23:C4:A5:1B:DF:D5:2E:F3:0F:02:8A:BF"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "at.saltyy.switchly",
         listOf(
             Hashes(
@@ -2108,6 +2217,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "bbc.mobile.news.ww",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "FD:76:B3:B8:DF:5F:E8:FD:59:09:57:EB:0F:78:A9:96:96:7D:D3:C8:BD:87:AF:F4:1F:47:E7:79:9D:06:5D:C7"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "be.chvp.nanoledger",
         listOf(
             Hashes(
@@ -2192,6 +2315,22 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "9E:DE:7A:8F:86:D2:B7:A4:32:F0:16:F7:8B:CD:1C:AD:A5:89:27:BA:FD:73:8B:1A:1C:44:B4:63:6D:3A:97:5D"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "bim.app",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID,
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "3F:D4:E0:9D:D9:BD:5A:EB:59:43:37:BE:38:CB:27:CA:D8:BD:E5:6E:1D:5E:F8:30:2D:3D:D5:CA:DF:BD:E9:3F"
                 ),
                 false
             )
@@ -2364,6 +2503,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "ca.cgagnier.wlednativeandroid",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "76:CE:BB:ED:53:6D:DC:EF:06:84:14:30:3D:E3:9D:2E:AB:EE:D9:19:66:0E:71:97:C3:DE:6D:2B:03:3F:D7:FF"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "ca.cmetcalfe.locationshare",
         listOf(
             Hashes(
@@ -2445,6 +2599,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "DF:6C:0E:8D:CD:F5:0E:E1:55:25:71:58:23:DB:AC:51:CB:7E:A9:66:AA:5B:62:52:AE:25:65:37:D1:B1:49:46"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "capital.cocos.app.twa",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE,
+                    Source.HTTPS_VERIFIED_DOMAIN
+                ),
+                listOf(
+                    "48:88:C4:B2:9C:59:0D:04:E9:F3:83:11:EE:C7:8A:5E:8D:C4:CC:A5:55:77:4B:EA:FE:2A:C7:98:EA:B3:88:38"
                 ),
                 false
             )
@@ -2947,6 +3116,22 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "cloud.phylum.drive",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID,
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "B4:29:F1:DD:24:DB:2C:4D:97:93:FC:0E:A3:21:57:20:64:10:E9:9F:ED:A4:2D:3C:06:34:10:15:39:C9:C5:FB"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "cloud.shelly.smartcontrol",
         listOf(
             Hashes(
@@ -2990,6 +3175,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "cn.super12138.todo",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "26:F6:E9:0A:11:81:FC:5A:4F:F0:0A:4C:BF:78:AB:58:DA:37:A0:C2:3D:77:09:2A:7E:00:1B:E3:04:F4:F1:2C"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "cn.wps.moffice_eng",
         listOf(
             Hashes(
@@ -2998,6 +3198,22 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "64:39:90:87:8D:3C:A8:39:52:A5:BE:5F:3E:58:D9:F8:BB:6C:DC:57:BF:0F:22:87:00:21:20:71:C6:8D:B3:D7"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "co.adityarajput.alarmetrics",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID,
+                    Source.HTTPS_VERIFIED_DOMAIN
+                ),
+                listOf(
+                    "56:0A:30:9B:4F:01:AC:3D:28:65:EA:C6:E3:C3:35:59:EC:C7:E9:AD:8E:A7:9E:CD:58:D2:56:B4:B6:45:8A:0E"
                 ),
                 false
             )
@@ -3191,6 +3407,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "33:20:91:B2:22:D7:08:6E:0F:8B:19:3E:8F:A1:37:FB:58:2B:CE:0C:E6:E6:0D:69:6A:59:83:BC:39:37:1F:22"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.abc.abcnews",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "84:FF:A7:41:2F:76:77:7E:76:A2:2F:5B:51:87:4E:01:2B:D8:16:07:11:0C:1B:2B:DA:3E:60:08:C4:BC:75:BE"
                 ),
                 false
             )
@@ -3993,6 +4223,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "0F:B9:60:E3:E4:95:76:73:E7:9C:55:7C:CB:69:FB:A7:A0:3A:C5:BC:C3:09:B4:E0:E9:E6:B0:97:79:A7:12:7F"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.alexisgordr.icdetector",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "A6:75:04:14:60:8D:C9:D0:D3:F8:47:60:23:88:FC:8F:85:AF:E5:4E:7F:66:B5:0D:29:E0:E6:60:A4:C6:14:43"
                 ),
                 false
             )
@@ -5159,6 +5404,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.astroloop.game",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "39:4C:55:37:71:2D:64:29:44:94:95:4F:89:C6:3A:28:63:43:47:F9:94:75:49:22:B1:78:06:C2:37:4C:2E:F9"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.asus.aihome",
         listOf(
             Hashes(
@@ -5367,6 +5627,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "95:2F:B5:3E:84:9F:7D:DA:70:FF:2B:42:B9:1F:52:D2:E4:91:0D:F9:CE:65:43:C6:3F:9F:7A:3D:BE:CD:E6:83"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.automattic.simplenote",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "B0:26:08:7F:08:DA:58:EF:18:57:32:41:CC:81:10:7A:A2:AA:97:83:A3:80:51:F6:D6:F0:EB:01:54:4E:14:6E"
                 ),
                 false
             )
@@ -5871,8 +6145,32 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.berkersen.practicesuite",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "43:F9:8C:D3:38:93:21:B0:08:5B:BF:6E:A5:B9:C6:B5:87:8D:DB:1D:B8:18:45:17:3D:0D:4F:39:0A:6B:32:8C"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.best.deskclock",
         listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "91:AE:C6:48:08:91:8F:21:CF:EC:27:33:9C:C5:BD:3F:52:97:59:FC:79:AC:32:BA:43:79:53:15:95:BD:37:5C"
+                ),
+                false
+            ),
             Hashes(
                 listOf(
                     Source.DIRECT_APK_LINK,
@@ -5971,6 +6269,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.bilibili.app.in",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "93:BA:27:0F:55:21:13:9E:CA:FE:4B:B6:38:AC:5B:11:98:BC:54:8F:62:D9:FD:8F:85:80:A0:79:FA:F5:91:0E"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.bilingify.readest",
         listOf(
             Hashes(
@@ -6050,6 +6362,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.bitstrips.imoji",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "64:4C:74:C9:11:0D:B4:4D:F7:35:D5:18:37:58:7C:C1:80:68:F1:F4:F9:B2:C7:2E:3E:58:07:53:4F:FA:36:50"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.bitwarden.authenticator",
         listOf(
             Hashes(
@@ -6058,6 +6384,22 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "45:BD:68:9E:B1:49:3E:AE:F1:9C:34:6D:C1:38:51:97:DD:BB:53:DD:C5:D0:94:76:DB:48:95:DF:75:B9:B5:3B"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.bivouac.app",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID,
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "7F:EA:90:2A:AC:6F:8C:F4:9A:5B:7B:0E:F8:60:27:3D:9B:37:F5:32:7C:04:9E:4A:C7:29:58:9E:CC:6F:E3:C2"
                 ),
                 false
             )
@@ -6094,6 +6436,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.blazify.music",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "9E:25:8A:A0:0A:D2:29:1B:67:B8:1F:69:5A:F0:65:DC:72:6F:99:E0:DF:31:D0:44:D3:A6:1D:06:33:84:3E:45"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.blizzard.messenger",
         listOf(
             Hashes(
@@ -6103,6 +6460,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "F7:83:85:9E:ED:6E:4A:40:A4:EB:D0:20:57:8D:36:E0:0A:62:CF:9C:F2:7D:A3:95:F7:7D:1D:73:A6:A9:A4:1F"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.block.juggle",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "91:58:F5:EC:26:6A:BA:9A:BD:A4:86:ED:1D:FE:A9:00:B0:A2:11:92:7D:35:86:E0:23:C4:1C:80:C3:93:A5:D1"
                 ),
                 false
             )
@@ -6184,6 +6555,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.bobek.compass",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "9D:CA:AA:64:A4:9D:0C:2A:08:13:9E:31:C7:2C:38:E1:E9:C6:AF:DF:AE:9B:C4:CC:0F:A6:98:D5:B9:C2:CC:D7"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.bolindadigital.BorrowBoxLibrary",
         listOf(
             Hashes(
@@ -6236,6 +6621,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "6A:C8:C8:A9:E6:F3:6E:14:E5:2A:0A:05:15:A3:6B:70:66:E7:20:A1:B0:C8:A1:B0:59:E0:78:17:50:A8:71:99"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.bookpine",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "5B:B9:7C:9F:20:91:0B:56:98:83:A1:AB:5C:76:67:F8:2F:BE:3E:D5:2F:E8:DA:0A:EE:DC:E5:7B:13:1F:4F:A8"
                 ),
                 false
             )
@@ -6322,6 +6721,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "E1:DE:D9:7F:0C:94:99:58:A9:90:F7:2F:C0:A8:C1:45:33:CC:31:BF:1C:0D:AF:41:92:2F:73:01:E2:53:72:13"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.boycat.app",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "70:AB:8F:C0:AC:3A:9A:C0:1A:15:F9:AB:D6:5F:38:46:1C:E1:D9:D9:77:BD:6E:B6:3A:96:7A:C5:7D:14:3B:D4"
                 ),
                 false
             )
@@ -6568,6 +6981,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.brother.mfc.mobileconnect",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "3B:53:F5:3B:91:B5:D0:53:5A:A3:D6:A6:5B:C1:42:69:86:52:2A:C9:DE:28:D8:71:57:2D:D5:11:7F:7D:4D:14"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.brother.printservice",
         listOf(
             Hashes(
@@ -6584,6 +7011,15 @@ val internalVerificationInfoDatabase = setOf(
     InternalDatabaseVerificationInfo(
         "com.brouken.player",
         listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "0D:D3:7A:73:5F:F7:5F:06:D0:9A:A6:61:BA:F7:9A:8D:12:86:4F:41:AE:B0:31:1D:81:7D:BC:85:F1:DE:D7:F8"
+                ),
+                false
+            ),
             Hashes(
                 listOf(
                     Source.ACCRESCENT,
@@ -6613,6 +7049,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.brunoschalch.timeuntil",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "4A:FC:03:A2:7F:3B:F1:24:70:2E:24:12:17:56:1E:FF:16:49:FA:E6:F5:BA:55:08:A2:0B:1D:A2:EF:D1:F1:57"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.budget.tracker_app",
         listOf(
             Hashes(
@@ -6621,6 +7071,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "DA:FB:B7:B4:4D:19:6D:98:0C:B1:49:F8:6C:7B:38:B4:D0:5D:E4:96:0E:1A:37:3D:89:27:AE:56:3A:77:9A:B6"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.buge.appmanager",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "4B:0E:44:46:33:05:30:80:17:56:B5:A2:68:0E:E5:52:6B:64:BA:98:2C:32:7F:56:75:8E:05:49:73:77:88:5B"
                 ),
                 false
             )
@@ -6871,6 +7336,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.capybara.calculator",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "FF:67:17:CA:A2:F3:BC:88:24:F9:75:7C:4C:B8:06:03:06:DF:A9:89:0A:68:91:D4:84:82:E1:43:3C:FC:CC:19"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.capyreader.app",
         listOf(
             Hashes(
@@ -6887,8 +7367,32 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.carrierpony.app",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "96:C6:0B:BA:B1:BD:D3:5F:69:C9:90:96:93:29:45:FE:8A:19:EC:3A:A9:16:E2:A0:BB:61:30:44:79:2D:D1:19"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.carriez.flutter_hbb",
         listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "85:36:6B:10:EC:AD:FF:33:E1:0C:53:25:04:44:A1:25:20:39:08:28:53:63:C2:7F:C6:2A:56:1F:96:60:FA:48"
+                ),
+                false
+            ),
             Hashes(
                 listOf(
                     Source.DIRECT_APK_LINK
@@ -7479,6 +7983,63 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.cnn.brasil",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "4C:82:FE:68:A9:C7:C2:38:6A:BE:96:26:AB:B4:F5:18:BB:96:C0:46:57:BC:CA:F2:52:67:85:58:C6:C2:35:10"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.cnn.indonesia",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "18:1D:3D:5A:C0:70:53:11:E3:69:0F:2E:80:7B:C9:09:EF:B1:31:A7:A0:8C:68:AE:D0:F9:19:62:11:DD:56:6D"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.cnn.mobile.android.phone",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "C5:47:EA:CB:70:46:0F:12:37:4E:5A:56:B8:E7:65:98:19:91:05:16:1A:8D:75:6B:B5:A8:AC:B0:FD:13:E6:C0"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.cocode.babakplayer",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "2C:70:C1:17:EA:37:A1:6A:9B:E5:AC:AB:A9:BB:DD:75:13:01:1D:E0:7D:D5:EA:32:79:B2:A2:32:EF:34:BC:EE"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.cocode.battleship",
         listOf(
             Hashes(
@@ -7541,6 +8102,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "D7:B6:2E:97:1F:CE:13:67:8E:83:AE:54:83:37:42:7A:2B:8A:77:96:85:34:50:6F:F0:23:BA:C3:D7:3B:2D:B0"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.codergautamyt.worldguessr",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "ED:36:D0:8F:5C:88:F1:77:9E:2E:F9:74:0F:31:7F:A2:2C:E8:0A:89:F2:36:37:28:60:51:7D:B6:6C:CE:FD:B8"
                 ),
                 false
             )
@@ -8125,6 +8700,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.darkrockstudios.apps.fasttrack",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "66:A4:DA:23:C9:00:C2:A5:7C:11:7C:02:60:59:EB:13:52:A0:4E:8A:7D:C0:0B:39:3B:BD:DB:CC:7E:13:83:B6"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.darusc.mousedroid",
         listOf(
             Hashes(
@@ -8344,6 +8934,22 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.deepanjanxyz.notepad",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID,
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "E4:99:5A:CE:98:1E:95:53:C4:93:A7:68:B1:9D:BC:E4:4D:66:BC:F2:75:A9:40:50:27:E3:CF:34:32:4C:AC:FD"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.deepl.mobiletranslator",
         listOf(
             Hashes(
@@ -8477,6 +9083,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.dena.automotive.taxibell",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "06:12:51:97:D2:88:E2:2B:72:50:F5:89:17:95:56:12:F1:AA:A5:01:DE:FC:1F:CE:3E:D6:79:53:FC:ED:CC:DD"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.deniscerri.ytdl",
         listOf(
             Hashes(
@@ -8487,6 +9107,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "26:36:45:CB:52:72:EB:29:07:59:FE:1F:59:14:9A:E2:4D:F6:CE:17:1E:9F:66:66:EE:AD:98:1D:3F:C6:4C:95"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.denser.june",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "E8:21:01:FC:C2:20:98:61:AF:DF:81:1C:03:12:F6:2A:A5:BA:8B:E3:10:E1:D2:74:C6:91:CE:6E:B5:D1:B7:BB"
                 ),
                 false
             )
@@ -8626,6 +9261,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.devwithzachary.completelinuxinstaller",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "C5:32:D7:63:FD:4E:C8:38:FA:11:80:05:D9:EB:51:EC:13:CE:72:16:7D:2B:0A:1A:84:52:CE:36:FC:49:19:9E"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.dhangofa.networktoggle",
         listOf(
             Hashes(
@@ -8649,6 +9299,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "64:A5:40:DE:F3:35:EF:35:08:80:CB:66:08:C9:26:5B:B4:CB:F7:FB:DE:40:D3:D8:C0:6A:EB:99:7C:27:63:5E"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.digilocker.android",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "5C:B0:D9:0E:40:4D:F4:79:49:4F:F4:6A:35:50:A9:3D:71:F3:70:C4:E4:9C:AD:65:9E:C7:A6:F0:09:D6:D9:F0"
                 ),
                 false
             )
@@ -8779,6 +9443,34 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "52:2E:01:1D:38:35:BA:12:DE:4F:8C:12:78:78:3A:56:71:11:FA:C7:D2:B5:CF:32:E0:29:CB:21:F2:DC:42:EA"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.doapps.android.mln.MLN_61930f86521c97f776f54356358d2dc2",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "8C:D0:14:BE:B4:1A:59:45:00:6C:03:43:78:49:16:DF:3D:A7:3A:41:B0:13:FF:78:D9:F5:35:A6:0C:37:D9:EA"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.doapps.android.mln.MLN_e4ef527c9470156af7f6cfd0f64b9097",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "8C:D0:14:BE:B4:1A:59:45:00:6C:03:43:78:49:16:DF:3D:A7:3A:41:B0:13:FF:78:D9:F5:35:A6:0C:37:D9:EA"
                 ),
                 false
             )
@@ -9128,6 +9820,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.dtgibson.snowraven",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "26:5A:89:0C:F1:B2:AE:00:3C:36:01:F8:65:96:61:1F:B0:A6:E3:DF:F1:99:41:A1:BB:DC:6F:4D:67:5B:97:CA"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.duckduckgo.mobile.android",
         listOf(
             Hashes(
@@ -9339,6 +10045,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.ecw.healow",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "D6:A7:BC:92:2F:B2:E7:13:99:15:E9:34:EB:BA:DF:36:83:C5:25:CB:C4:4F:9D:EF:11:5A:70:FA:A5:77:02:87"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.eddyizm.degoogled.tempus",
         listOf(
             Hashes(
@@ -9349,6 +10069,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "B7:85:01:B9:34:D0:4E:0A:CA:8D:94:AF:D6:72:6A:4D:1D:CE:65:79:7F:1D:41:71:0F:64:3C:29:00:EB:1D:1D"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.eden.alarmplus",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "69:8F:B1:58:32:58:EB:52:25:EE:FC:17:44:92:57:CB:D9:DC:8E:4E:33:23:6F:9A:7B:A7:E6:0A:06:1A:66:88"
                 ),
                 false
             )
@@ -9434,6 +10169,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "8A:DE:FE:CE:37:49:DC:F2:3C:3C:EB:3A:8B:BB:C9:A1:D8:80:91:B6:76:30:05:88:91:1B:B5:8B:85:97:0B:AF"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.elasticrock.keepscreenon",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "BB:95:03:BE:14:86:02:81:33:B3:3E:AB:CE:97:32:10:0E:9A:33:10:65:E3:2F:A2:A0:33:A9:34:98:BA:E6:D6"
                 ),
                 false
             )
@@ -9762,6 +10512,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "E7:44:5C:91:8E:52:D4:6A:CC:02:40:15:8E:F7:8E:F8:8C:1A:07:F2:6E:C0:D3:0B:80:0E:18:B6:05:62:0F:DC"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.example.wiprober",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "2E:A2:91:77:E8:35:DD:5C:E7:FD:94:25:7E:75:89:A7:90:7C:4F:B4:A2:52:0D:09:FC:DB:44:8A:E5:5B:5B:46"
                 ),
                 false
             )
@@ -10149,6 +10914,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "D3:BA:CD:DC:FF:1E:2F:EB:89:59:F9:19:A7:2A:6F:79:AB:8F:DE:3F:3D:E5:C8:FF:8B:73:E8:11:AE:72:C8:DD"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.filestech.sms",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "B0:9A:95:11:14:90:88:85:AE:FE:61:44:AC:98:09:75:DD:8B:D8:89:BE:B9:E6:16:76:A5:C2:C8:96:6C:68:7D"
                 ),
                 false
             )
@@ -11095,6 +11875,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.garfiec.librechat",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "66:8A:71:96:6A:07:06:14:D1:44:95:5D:83:E7:23:6A:3C:ED:77:F8:64:08:57:C3:FA:84:B0:3C:CD:E4:0E:59"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.garmin.android.apps.connectmobile",
         listOf(
             Hashes(
@@ -11195,6 +11990,15 @@ val internalVerificationInfoDatabase = setOf(
     InternalDatabaseVerificationInfo(
         "com.geeksville.mesh",
         listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "42:17:52:DC:57:40:38:B5:6B:86:61:1C:2F:47:DB:2B:0F:A2:EA:59:E1:18:9C:AA:90:8D:37:D6:CD:40:0E:BB"
+                ),
+                false
+            ),
             Hashes(
                 listOf(
                     Source.DIRECT_APK_LINK,
@@ -11511,6 +12315,15 @@ val internalVerificationInfoDatabase = setOf(
     InternalDatabaseVerificationInfo(
         "com.github.gotify",
         listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "5D:73:C2:2F:A3:A4:66:D6:02:C5:04:17:74:DC:B0:5B:E6:24:EA:8E:08:0D:ED:75:2C:14:25:B1:A3:9C:99:6B"
+                ),
+                false
+            ),
             Hashes(
                 listOf(
                     Source.GOOGLE_PLAY_STORE
@@ -11917,6 +12730,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.github.vauvenal5.yaga",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "70:CD:1E:A0:F1:8E:B5:55:35:A5:94:E5:79:4D:90:E6:B9:3E:F2:5F:C4:1F:69:0A:A3:60:77:85:CB:5B:BD:23"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.github.warren_bank.exoplayer_airplay_receiver",
         listOf(
             Hashes(
@@ -12009,6 +12837,15 @@ val internalVerificationInfoDatabase = setOf(
     InternalDatabaseVerificationInfo(
         "com.gitlab.mudlej.MjPdfReader",
         listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "61:F9:98:1B:A0:D6:F5:D7:75:75:8E:C8:32:31:37:5F:FD:AE:FB:59:36:79:84:BF:24:B3:DA:B5:C8:64:A9:D1"
+                ),
+                false
+            ),
             Hashes(
                 listOf(
                     Source.DIRECT_APK_LINK,
@@ -12235,6 +13072,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.google.android.apps.books",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "7C:E8:3C:1B:71:F3:D5:72:FE:D0:4C:8D:40:C5:CB:10:FF:75:E6:D8:7D:9D:F6:FB:D5:3F:04:68:C2:90:50:53",
+                    "F0:FD:6C:5B:41:0F:25:CB:25:C3:B5:33:46:C8:97:2F:AE:30:F8:EE:74:11:DF:91:04:80:AD:6B:2D:60:DB:83"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.google.android.apps.chromecast.app",
         listOf(
             Hashes(
@@ -12351,6 +13203,21 @@ val internalVerificationInfoDatabase = setOf(
                 listOf(
                     "0F:07:1C:60:F2:3C:18:15:0B:E0:CD:68:A5:8C:51:12:DB:10:67:73:FD:B4:35:3B:F6:18:64:B9:90:81:21:62",
                     "CC:70:49:EB:F7:26:39:1F:DE:00:A9:53:D6:7E:79:E9:CD:72:C1:40:07:6C:D9:E3:DC:86:CA:A7:51:A9:DE:65"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.google.android.apps.giant",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "3D:7A:12:23:01:9A:A3:9D:9E:A0:E3:43:6A:B7:C0:89:6B:FB:4F:B6:79:F4:DE:5F:E7:C2:3F:32:6C:8F:99:4A",
+                    "5A:AD:2B:EE:6D:B9:5D:17:E0:5A:08:D7:D1:E6:4C:10:A1:51:18:79:15:44:83:91:6B:6A:E6:C7:FD:9C:B0:C6"
                 ),
                 false
             )
@@ -12518,6 +13385,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.google.android.apps.pixel.aurelius",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "3A:4B:5F:38:3B:BB:E6:DF:AD:A0:62:95:DC:35:75:EB:10:95:DE:E0:17:CF:FC:E0:31:02:E2:3D:96:9B:91:05"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.google.android.apps.pixel.creativeassistant",
         listOf(
             Hashes(
@@ -12577,6 +13458,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.google.android.apps.subscriptions.red",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "E3:57:F0:22:AB:8E:DB:77:1E:37:4E:58:68:08:E2:68:C9:14:EB:34:DC:6C:7A:06:8C:0E:0A:05:C8:12:89:53"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.google.android.apps.tachyon",
         listOf(
             Hashes(
@@ -12627,6 +13522,22 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "3D:7A:12:23:01:9A:A3:9D:9E:A0:E3:43:6A:B7:C0:89:6B:FB:4F:B6:79:F4:DE:5F:E7:C2:3F:32:6C:8F:99:4A"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.google.android.apps.tycho",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "4C:36:AF:4A:5B:DA:D9:7C:1F:3D:8B:28:34:16:D2:44:49:6C:2A:C5:EA:FE:82:26:07:9E:F6:F6:76:FD:18:59",
+                    "8C:4E:8F:36:4C:B1:32:D4:16:26:F6:77:49:A6:38:56:05:F5:1D:36:50:98:C0:CB:59:76:EB:5C:15:00:A3:CE",
+                    "B3:35:4F:D4:8C:DE:65:7C:0B:2C:E8:E9:33:18:08:EF:C3:00:E3:BC:6B:1F:93:1B:54:8A:4A:F5:81:68:54:19"
                 ),
                 false
             )
@@ -12984,6 +13895,22 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.google.android.keep",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "7C:E8:3C:1B:71:F3:D5:72:FE:D0:4C:8D:40:C5:CB:10:FF:75:E6:D8:7D:9D:F6:FB:D5:3F:04:68:C2:90:50:53",
+                    "E6:A1:60:4A:39:F8:C6:55:23:1F:35:54:87:05:54:ED:AB:D6:8C:2B:83:75:50:BD:C9:BB:85:A9:4B:65:AD:C5",
+                    "F0:FD:6C:5B:41:0F:25:CB:25:C3:B5:33:46:C8:97:2F:AE:30:F8:EE:74:11:DF:91:04:80:AD:6B:2D:60:DB:83"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.google.android.markup",
         listOf(
             Hashes(
@@ -13297,6 +14224,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "40:A5:E6:B9:89:F0:44:05:79:12:AF:CB:DB:CB:63:4F:4D:41:43:12:16:6A:D4:71:3C:FD:64:DB:E4:FC:1D:8F"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.grammarly.android.keyboard",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE,
+                    Source.HTTPS_VERIFIED_DOMAIN
+                ),
+                listOf(
+                    "E8:9D:A9:A7:A6:9D:24:A9:93:4F:2C:DF:96:37:A5:AB:34:25:E0:17:86:C8:F3:C7:5F:DC:25:14:C0:16:F1:4B"
                 ),
                 false
             )
@@ -13762,6 +14704,35 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.helgeapps.backgroundvideorecorder",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "10:CB:8B:3D:EC:91:3B:FD:99:55:17:4F:F0:6F:66:38:4B:5D:50:6B:3C:AA:82:0C:04:0D:CA:B0:19:63:D9:7C"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.heronikostudios.metajammer",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "36:D6:9B:D7:8C:8A:44:90:C2:BC:3F:53:29:6A:BD:68:88:7E:2A:50:AD:9B:9D:A1:C3:6C:CC:D6:4E:96:AF:01"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.heytap.browser",
         listOf(
             Hashes(
@@ -13801,6 +14772,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "95:0A:5B:F9:8A:6C:43:76:9D:80:0A:AC:37:1E:83:B8:A6:32:B5:5D:E9:83:49:C0:1D:C5:41:9E:90:ED:B1:AB"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.hintsolutions.raintv",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "DA:8E:D3:9A:9A:90:BE:A6:10:C2:82:13:66:D5:67:6D:0B:38:65:B4:96:82:5E:CA:22:6A:F2:4E:35:81:16:31"
                 ),
                 false
             )
@@ -13872,6 +14857,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "B1:45:A7:CB:36:4E:81:25:92:11:5E:FC:B1:E3:A8:BC:7B:56:45:C5:70:49:3C:B9:0A:07:5C:35:93:DC:2A:CB"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.hulu.plus",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "CF:BD:F8:DC:D9:64:69:24:3D:DE:61:8A:D6:A1:2F:A3:76:85:BA:98:F5:C6:F4:C7:78:BA:9F:BF:75:A8:B1:45"
                 ),
                 false
             )
@@ -14000,6 +14999,15 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "20:71:53:4F:0F:4B:5E:54:AE:95:2D:D2:75:D7:0D:A6:E3:45:9E:E6:99:09:D2:AB:1B:48:43:C4:C5:B2:1A:45"
+                ),
+                false
+            ),
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "24:A3:D4:75:6C:62:DD:69:C8:6D:F6:9A:A7:FA:32:7B:2A:6B:F5:5F:55:C4:A1:74:9F:99:BD:1D:A7:59:06:BB"
                 ),
                 false
             )
@@ -14264,6 +15272,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "99:63:A2:72:DC:38:28:E2:3C:CD:DD:F2:12:1A:32:AD:42:8C:66:33:F1:88:C5:C2:63:B7:44:14:DC:20:A3:3F"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.inspiredandroid.linuxcommandbibliotheca",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "73:D5:6F:21:D9:A6:AE:BE:AC:88:E0:E0:91:16:D7:5A:FF:DC:FD:B0:CB:82:D5:3F:AE:A2:DA:08:6E:3D:1B:E9"
                 ),
                 false
             )
@@ -14649,6 +15671,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "67:A2:C1:45:9B:CE:29:6B:4C:B0:CD:15:8B:89:2D:62:B8:89:76:41:E6:50:54:4D:46:05:F1:CF:36:67:71:85"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.javimetallab.morselightcrypt",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "FE:77:DB:47:86:16:26:55:45:B2:77:89:20:80:E2:7E:04:78:C0:96:C1:8F:3C:D2:9E:55:31:64:78:55:D6:7A"
                 ),
                 false
             )
@@ -15922,6 +16959,36 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.leekleak.trafficlight.lite",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "5D:C0:01:06:C7:7C:B2:85:C0:B2:C5:18:81:EE:E9:50:73:E5:DD:0C:5F:6D:9F:09:98:07:D7:A3:D7:AC:CF:37"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.leenhawk.gproxy.desktop",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "80:B7:79:5D:2D:55:7B:AD:6F:BA:2A:95:67:71:C9:1F:77:F1:CE:EF:5E:2B:53:6E:45:EE:E3:14:A7:4E:ED:1C"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.leftovers.app",
         listOf(
             Hashes(
@@ -16167,6 +17234,15 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "D6:CE:3A:4D:F1:50:60:FE:48:8F:E5:24:41:A5:49:DE:E4:BA:19:9B:36:E2:CB:1E:D9:08:5C:CA:8B:FA:1A:CA"
+                ),
+                false
+            ),
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "E7:81:CF:FB:D6:73:7C:4E:4A:C4:71:A1:D2:47:62:62:6B:13:9A:19:AC:87:13:13:54:D2:C6:EA:9B:03:C7:2A"
                 ),
                 false
             )
@@ -16637,6 +17713,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.marotidev.Overmorrow",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "9A:3C:95:57:AA:F3:44:35:79:2F:FE:18:AB:50:2F:77:AE:F5:5C:1D:52:95:DF:60:F4:9F:96:38:04:DE:97:6A"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.marotoweb.cajuscan_app",
         listOf(
             Hashes(
@@ -17004,6 +18095,15 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "71:6B:E9:8A:10:A8:86:04:5C:C3:C3:9A:7A:BA:F5:01:B9:43:4B:96:02:B2:5D:02:A8:9C:32:6B:7C:7B:9D:0A"
+                ),
+                false
+            ),
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "AA:CF:7C:F8:A5:4D:B2:93:08:BD:A2:73:C0:9E:69:F7:96:B4:C3:18:B1:69:1B:67:CC:65:E9:54:40:96:3E:50"
                 ),
                 false
             )
@@ -17486,6 +18586,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.mine.autoprofiles",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "24:70:74:8C:BE:67:71:F6:C6:E0:4A:3F:61:DC:4C:0D:82:16:6A:8C:A2:15:1E:8E:0A:E3:F6:4D:EF:0E:9C:D7"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.mine.autoshine",
         listOf(
             Hashes(
@@ -17911,6 +19026,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.msf.angelmobile",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "74:7E:13:EC:28:37:47:CF:EF:06:71:E8:15:97:EB:AA:AE:47:41:07:0E:F5:BA:18:41:44:43:23:E5:57:AD:89"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.mskd.flux",
         listOf(
             Hashes(
@@ -18076,6 +19205,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.naviapp",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "59:2A:13:A3:9B:01:68:EE:BA:DC:5F:18:42:44:2B:48:03:15:96:0C:F0:E4:4D:CB:21:B8:A8:13:53:CF:18:98"
                 ),
                 false
             )
@@ -18363,6 +19506,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.nextspaceflight.android.nextspaceflight",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE,
+                    Source.HTTPS_VERIFIED_DOMAIN
+                ),
+                listOf(
+                    "51:2B:81:89:3B:13:FF:AD:9D:69:3C:EE:91:A4:16:0C:33:11:90:8F:36:95:29:F9:95:6E:7E:1D:E0:DE:10:F0"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.nfcarchiver.banana_split",
         listOf(
             Hashes(
@@ -18433,6 +19591,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.nic.roam",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "12:FB:18:F4:88:A7:D8:67:38:53:21:E7:FB:A7:59:CA:F1:BF:4A:62:31:E0:55:BA:BC:FB:8F:E2:3C:06:BD:F0"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.niksoftware.snapseed",
         listOf(
             Hashes(
@@ -18483,6 +19656,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "1B:C2:C2:5D:00:8B:FD:03:02:3C:1B:A6:01:40:DF:D2:C1:7F:85:0A:4A:D5:25:03:88:E2:CF:29:2E:02:16:7D"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.nitulshah.nudge",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "EA:38:60:56:C0:1F:66:C3:FF:6C:77:E2:88:E1:9B:99:72:E7:6E:25:D3:66:2C:43:F2:6A:91:B8:4F:EA:6E:DF"
                 ),
                 false
             )
@@ -18540,6 +19728,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "89:E9:25:32:1F:51:3C:34:68:AA:47:7B:29:FA:5E:59:6D:C4:46:71:74:77:F1:49:70:45:64:09:65:03:28:A8"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.noirdraco.pixelcomfort",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "B9:B6:BB:0D:1B:94:BC:EC:2B:03:44:0C:32:C0:E6:D9:51:EF:06:E4:FA:D5:D3:74:2E:1C:9A:28:D6:E2:4F:7D"
                 ),
                 false
             )
@@ -18685,6 +19888,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.nothingsecure",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "91:96:48:0B:D9:B6:5C:A5:B8:F2:54:60:AD:9F:41:11:03:C6:63:EF:C7:97:87:BC:A9:B1:CA:03:A1:B8:46:72"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.noty.app",
         listOf(
             Hashes(
@@ -18709,6 +19927,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "FA:F2:7F:E0:B3:7E:52:05:74:C1:AC:A0:7B:82:10:98:20:96:F0:78:09:A9:E5:CC:79:57:10:40:75:18:46:AE"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.nsheremet.filmlab",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "C8:2F:44:78:E4:4B:E1:91:6F:7A:E1:91:00:71:AD:07:DC:05:2A:F4:83:3A:2E:53:D7:21:A5:CC:02:87:5E:C2"
                 ),
                 false
             )
@@ -18845,7 +20078,52 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.odiousapps.mx3buttonmapper",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "6E:19:4E:3A:58:BA:96:86:13:AF:C2:35:13:6F:63:FB:84:5E:8A:A0:D7:18:E7:09:25:CA:C0:4A:91:C7:C0:41"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.odiousapps.mx3launcher",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "6E:19:4E:3A:58:BA:96:86:13:AF:C2:35:13:6F:63:FB:84:5E:8A:A0:D7:18:E7:09:25:CA:C0:4A:91:C7:C0:41"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.odiousapps.weewxweather",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "43:59:B9:57:AA:3A:D7:4B:5C:4B:19:A8:77:76:99:C1:DE:CC:D3:CF:BD:50:C2:E3:1B:36:5E:88:C0:45:32:01"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.odiousapps.z2mdash",
         listOf(
             Hashes(
                 listOf(
@@ -19163,6 +20441,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "54:33:6B:2F:36:F9:ED:C8:B9:02:74:15:F7:5A:D0:7B:06:05:4D:9B:4A:C9:FE:61:67:53:2C:12:86:90:1D:A2"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.openbubbles.openpigeon",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "CB:77:DB:97:3F:D8:CE:CD:55:75:B0:85:92:F4:4C:F5:4C:25:DE:21:B7:95:3F:ED:45:7C:BD:F4:36:D4:01:1D"
                 ),
                 false
             )
@@ -19495,6 +20787,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "27:14:06:D5:BA:F7:90:50:6E:91:4D:82:AC:A2:53:33:36:AE:08:3D:01:C7:9F:BA:CB:00:15:F4:2E:4F:F6:1F"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.owncloud.android",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "A1:B7:BF:C3:CD:5D:C7:85:BD:86:80:84:5D:50:14:C6:F0:89:44:AE:49:CA:03:1A:9E:7D:5E:0A:37:B1:82:D0"
                 ),
                 false
             )
@@ -19989,6 +21295,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "11:32:63:4B:48:71:56:3B:DC:9F:5E:70:C0:CC:EE:01:8F:03:99:8D:3E:AC:92:5F:14:02:8D:3A:67:FE:9C:0F"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.pierspad.betterlauncher",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "21:5B:0F:09:B8:33:49:11:F8:E2:83:FA:9C:CE:3D:3C:40:01:99:D4:CC:B2:2B:DF:01:AC:28:36:C6:A9:7A:E8"
                 ),
                 false
             )
@@ -20495,6 +21816,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.prof18.feedflow",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "90:EF:EB:4F:04:23:6A:1D:D4:8B:83:0E:5B:53:0E:47:40:64:53:93:5A:16:B2:BD:C4:F1:11:A4:83:A8:14:7D"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.professor.zerion",
         listOf(
             Hashes(
@@ -20504,6 +21839,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "D7:FD:B1:11:25:89:0D:13:3A:E8:9D:8B:A4:F4:33:1D:90:45:E2:1E:F0:1D:98:99:A7:CD:EE:68:88:F7:04:C8"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.pronaycoding.blankee",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "7D:72:22:B1:BA:2D:22:B7:4B:7A:84:32:B9:21:02:3C:8E:55:1D:AE:01:15:55:9C:9B:E3:5E:4A:D1:6E:BC:22"
                 ),
                 false
             )
@@ -21021,6 +22371,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.replit.app",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE,
+                    Source.HTTPS_VERIFIED_DOMAIN
+                ),
+                listOf(
+                    "3D:27:4F:C0:BF:F8:CE:59:BB:9C:ED:49:E5:D3:25:37:B8:5F:AD:40:C2:D3:5E:87:DC:D6:E2:05:80:DD:FA:6E"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.resolvecommunity.awaydoomscrollin",
         listOf(
             Hashes(
@@ -21135,6 +22500,15 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "D7:A5:EA:B3:09:02:C9:B2:77:5A:F6:FB:4E:AC:2D:29:4A:64:63:4F:B4:7D:D1:38:2B:C3:AC:5B:F6:69:98:2E"
+                ),
+                false
+            ),
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "F2:B1:EA:BC:DE:44:D6:2B:96:92:C5:28:01:07:7C:93:1D:CB:86:29:3C:2B:39:67:BD:C6:44:A1:C8:D8:37:EB"
                 ),
                 false
             )
@@ -21322,6 +22696,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "35:0B:01:5F:24:DC:BB:B7:56:FB:11:FE:A9:44:1E:1A:6F:D8:AB:EC:76:8B:A1:61:84:46:6A:44:E0:E7:48:29"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.rma.bsnl",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "20:9C:33:3C:37:E5:71:90:82:55:C5:BE:38:64:5C:15:31:1C:B0:6E:1A:50:4E:E8:DB:0A:16:A4:B5:E0:C4:E0"
                 ),
                 false
             )
@@ -21523,6 +22911,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.rtbishop.look4sat",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "BC:A4:85:CD:B2:6A:2D:1D:83:2A:87:E3:93:99:58:88:C2:2A:37:4C:8F:2F:EB:C5:53:A7:DF:57:4C:3B:65:90"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.ruizlenato.karabau",
         listOf(
             Hashes(
@@ -21614,10 +23016,28 @@ val internalVerificationInfoDatabase = setOf(
         listOf(
             Hashes(
                 listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "37:50:D8:F7:67:C4:DE:B8:CE:10:94:44:C6:73:91:9C:C0:D2:8B:A1:06:9C:97:42:D1:D9:5F:2A:21:19:BF:19"
+                ),
+                false
+            ),
+            Hashes(
+                listOf(
                     Source.DIRECT_APK_LINK
                 ),
                 listOf(
                     "B2:D9:93:8C:97:FA:77:DF:78:14:2C:31:1D:23:4A:AE:9E:70:6F:10:CC:BA:16:7F:2A:2A:3E:33:52:8C:1D:CF"
+                ),
+                false
+            ),
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "CA:6B:D6:6C:A9:E3:55:FE:48:2F:26:8D:FC:E7:33:DF:22:F0:C5:86:F3:14:FB:09:5C:3F:CF:02:04:D6:5E:7A"
                 ),
                 false
             )
@@ -21632,6 +23052,34 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "95:08:81:F5:11:82:15:D2:D2:74:5A:D3:6D:08:8A:7C:A1:48:E8:04:33:A0:A2:0C:14:B3:CE:FF:D5:B3:4E:55"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.safekey.authenticator",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "B6:5B:B0:13:1C:AA:22:C4:5D:99:EA:4E:2C:3E:99:B3:98:0E:AE:0D:C5:64:71:90:F4:1A:28:78:E6:D8:84:12"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.safeway.client.android.safeway",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "C1:75:DF:7B:35:69:EA:53:23:9E:78:69:4D:16:88:2A:C0:F2:42:C6:53:B7:01:6A:3D:F1:46:B8:11:5A:6F:D9"
                 ),
                 false
             )
@@ -22259,6 +23707,51 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.seca.contacts",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "2F:DE:A7:B4:6B:EF:FE:16:45:9B:B4:DC:DD:34:DB:5E:0C:B9:12:27:4A:5E:B6:28:E4:B0:D8:A5:96:21:17:90"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.seca.messages",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "2F:DE:A7:B4:6B:EF:FE:16:45:9B:B4:DC:DD:34:DB:5E:0C:B9:12:27:4A:5E:B6:28:E4:B0:D8:A5:96:21:17:90"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.seca.phone",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "2F:DE:A7:B4:6B:EF:FE:16:45:9B:B4:DC:DD:34:DB:5E:0C:B9:12:27:4A:5E:B6:28:E4:B0:D8:A5:96:21:17:90"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.securescreen.app",
         listOf(
             Hashes(
@@ -22581,6 +24074,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.siddarthkay.nullpointer",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "3A:56:E6:54:73:FB:61:56:BC:6C:D0:45:80:63:F5:47:8D:7A:94:A0:22:CD:8A:71:83:16:ED:24:5C:30:54:58"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.siddharthagolu.fastlog",
         listOf(
             Hashes(
@@ -22605,6 +24113,35 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "5E:4C:34:03:E1:6C:C6:02:17:D2:9E:89:77:3E:31:65:6A:A7:7F:40:7F:1F:32:10:BD:80:C3:70:E5:41:33:79"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.sidhant.periodictable",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "5E:4C:34:03:E1:6C:C6:02:17:D2:9E:89:77:3E:31:65:6A:A7:7F:40:7F:1F:32:10:BD:80:C3:70:E5:41:33:79"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.sidhant.wallet",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "89:DA:6C:B3:D0:C1:1C:36:59:D5:C0:F6:37:C4:9C:70:90:C2:71:0F:DB:25:3F:D9:0F:A1:D9:7E:B0:38:C7:D5"
                 ),
                 false
             )
@@ -22982,6 +24519,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "42:76:91:96:80:F4:AB:A6:D4:19:24:03:1C:20:AC:26:24:FE:EA:5E:8E:C6:8A:36:52:9B:2A:CB:66:4D:91:1E"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.sosauce.cinnamon",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "B8:C8:8B:D4:1B:C8:AC:24:05:1D:15:E7:0D:18:D8:B1:91:9A:26:1E:B8:7F:D8:6D:B6:88:2D:21:92:88:7A:55"
                 ),
                 false
             )
@@ -23478,6 +25030,15 @@ val internalVerificationInfoDatabase = setOf(
                     "C1:0C:44:CD:AD:B5:E3:C1:DD:0F:61:91:BC:12:F0:CA:2C:75:21:F2:D6:2A:67:2F:4A:F1:CF:CA:97:15:21:3E"
                 ),
                 false
+            ),
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "D8:03:83:52:8A:16:B6:54:3F:40:63:56:02:CD:61:2C:D2:20:60:FD:CF:D9:51:2D:E6:8D:4D:9A:BD:C1:FC:9B"
+                ),
+                false
             )
         )
     ),
@@ -23519,6 +25080,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "0B:30:E6:36:FE:98:0A:30:1E:81:E3:5C:03:A7:37:FD:47:DA:B1:6A:71:46:2A:94:75:57:C4:DD:3D:83:B4:4E"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.substack.app",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE,
+                    Source.HTTPS_VERIFIED_DOMAIN
+                ),
+                listOf(
+                    "9F:6F:3F:65:08:0D:E1:EC:EF:3E:39:61:AD:46:8F:F3:20:4B:D9:97:6D:6C:88:CF:95:D9:A3:46:22:65:3C:F5"
                 ),
                 false
             )
@@ -23622,6 +25198,15 @@ val internalVerificationInfoDatabase = setOf(
                     "16:3C:87:6B:91:7D:76:20:A3:92:92:CC:9D:7C:3C:DF:0C:3C:65:93:24:AB:45:9D:5D:AF:D9:B9:97:11:17:AA"
                 ),
                 false
+            ),
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "46:D7:87:E6:92:97:44:59:A5:CA:2F:72:D9:FC:B2:52:C2:52:CF:73:96:E8:8A:CD:79:08:E9:91:6B:60:20:64"
+                ),
+                false
             )
         )
     ),
@@ -23677,6 +25262,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.swim.abrechnung",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "56:BF:71:34:10:D2:90:0F:20:03:7A:B6:D4:1D:03:91:71:AC:02:36:3C:75:F2:D8:95:CF:B7:26:A4:1F:25:B5"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.swordfish.lemuroid",
         listOf(
             Hashes(
@@ -23714,6 +25314,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.sysreadoutmonitor.app",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "3B:69:C2:D7:C5:44:17:C4:53:B4:C6:76:F2:3E:36:11:93:74:A6:8E:11:09:C3:23:A0:C2:51:58:1C:60:05:DC"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.syz.mprint",
         listOf(
             Hashes(
@@ -23737,6 +25352,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "74:E0:55:A5:1A:BB:CB:06:1B:D8:A6:97:50:AD:B0:1A:6D:6F:7A:4E:9E:F1:64:50:5D:1C:6F:B0:38:1E:28:87"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.tacobell.canada",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "A3:2B:7E:AE:14:A6:9F:24:01:7E:2C:7F:B3:1E:5B:FD:30:4F:8A:78:86:4E:C7:B4:DA:F1:52:5D:AE:2A:AB:F3"
                 ),
                 false
             )
@@ -24162,6 +25791,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.thegrizzlylabs.geniusscan.free",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "15:A6:57:77:0A:66:D1:BE:51:3E:1C:E7:E8:B8:EE:9D:C9:5E:BA:11:AE:28:6C:D1:EC:92:F5:10:64:4D:1B:C1"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.theripper.slowmail",
         listOf(
             Hashes(
@@ -24264,6 +25907,35 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.thomsonreuters.reuters",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "EA:8A:C7:F9:F2:38:AD:63:DC:9E:3D:BB:29:16:67:CA:97:40:5A:9B:1B:A9:08:AE:0B:AD:7D:70:3D:FE:76:01"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.thothterm.debian",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "CA:32:6F:06:76:47:4F:7D:E4:81:3C:D2:7E:C8:C6:18:76:79:26:79:0B:E5:E6:93:6C:4C:11:2E:2B:AB:5C:A6"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.threesixtyentertainment.nesn",
         listOf(
             Hashes(
@@ -24359,6 +26031,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "75:B2:EE:12:DF:7F:52:8C:A9:AA:9F:32:7E:E5:F8:6C:86:23:87:C6:C4:BA:42:11:30:02:9C:DA:4C:53:27:69"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.tk.quicksearch",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "2B:04:DE:47:0F:C4:D9:54:3A:EF:5C:06:C9:CB:F4:D7:82:2C:97:CA:20:B7:70:06:20:67:42:75:A8:EF:E0:80"
                 ),
                 false
             )
@@ -24815,6 +26501,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.trikset.gamepad2",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "72:FE:BA:E4:8A:BF:51:62:C1:B8:2B:F1:7D:02:AE:6F:0A:37:30:FA:E3:F3:75:E9:54:6E:EE:E7:C4:04:7F:A3"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.triodos.bankingnl",
         listOf(
             Hashes(
@@ -25030,6 +26731,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.twig.app",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "19:6F:63:3E:94:2B:F4:F3:2F:87:5B:98:C8:FF:18:11:38:25:6B:A3:29:A6:33:64:E3:A3:9F:15:4C:1A:5E:62"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.twitter.android",
         listOf(
             Hashes(
@@ -25208,6 +26924,15 @@ val internalVerificationInfoDatabase = setOf(
             ),
             Hashes(
                 listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "73:12:7D:CB:AD:76:92:7A:E0:E1:1A:BB:3B:FA:D0:89:A8:95:F3:01:C0:33:C7:5F:D7:98:B9:95:5F:33:77:59"
+                ),
+                false
+            ),
+            Hashes(
+                listOf(
                     Source.GOOGLE_PLAY_STORE
                 ),
                 listOf(
@@ -25290,6 +27015,20 @@ val internalVerificationInfoDatabase = setOf(
     ),
     InternalDatabaseVerificationInfo(
         "com.urbandroid.kinestop",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "2F:84:FB:3C:3A:39:CA:F2:01:A1:11:54:03:7B:50:D3:2C:05:A4:C1:18:B8:F1:39:F9:C7:9C:15:FB:D5:54:82"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.urbandroid.lux",
         listOf(
             Hashes(
                 listOf(
@@ -25690,6 +27429,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "C7:7E:26:31:AC:04:51:C0:86:F2:5F:79:AE:25:82:38:AF:A4:00:96:1E:8D:59:9D:B7:8E:25:EA:DC:DC:C9:47"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.venngo.mobileperks",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "70:4B:9C:17:26:A6:B1:40:A1:B1:5E:46:B4:B7:71:03:1F:B5:79:18:83:FC:EE:23:6D:4F:9F:24:81:B1:22:30"
                 ),
                 false
             )
@@ -26101,6 +27854,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.vwfndr.mbl",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "F9:5B:F9:26:3E:65:73:FF:9F:62:3D:61:A8:3D:6A:BB:6F:EF:89:12:11:97:52:FD:3F:4D:D0:8F:A9:E7:34:37"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.vzw.hss.myverizon",
         listOf(
             Hashes(
@@ -26332,6 +28099,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.weather.Weather",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "8F:BA:0E:8F:45:FC:7A:9E:89:CC:42:10:D0:50:52:FB:06:6A:23:91:73:E9:33:E2:A1:73:9F:45:80:0C:EF:27"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.weawow",
         listOf(
             Hashes(
@@ -26369,6 +28150,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "43:BC:14:3B:C9:62:7C:B3:45:FC:8A:F9:40:A1:21:DE:B3:6F:1D:C6:71:62:26:B1:46:2B:E5:2D:73:EB:58:F1"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.wellsFargo.ceomobile",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "6A:2D:2B:76:89:BE:B7:59:B8:15:D4:AA:58:27:08:F6:1E:79:32:BB:1A:2B:82:13:E4:CF:1F:C3:D8:EC:4C:5E"
                 ),
                 false
             )
@@ -26498,6 +28293,20 @@ val internalVerificationInfoDatabase = setOf(
                 listOf(
                     "39:87:D0:43:D1:0A:EF:AF:5A:87:10:B3:67:14:18:FE:57:E0:E1:9B:65:3C:9D:F8:25:58:FE:B5:FF:CE:5D:44",
                     "FB:92:0D:38:1B:EE:1B:20:93:F2:7D:C8:F1:3D:99:4D:A6:29:DC:91:88:7D:05:29:B3:5C:9A:2D:C4:F4:A6:C2"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.whoop.android",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "4F:F1:DA:C8:48:2C:CE:1E:12:1E:B1:97:96:9F:86:34:BA:34:08:EE:16:A1:71:97:D4:BB:FC:DB:6D:B9:C8:E2"
                 ),
                 false
             )
@@ -26821,6 +28630,35 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.xingin.xhs",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "DB:F2:DD:FE:68:DC:6C:3D:7B:DB:D1:C7:0A:AE:13:99:3F:50:FA:99:B5:1D:6F:0C:66:8A:28:4E:E9:E6:FD:CD"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.xlollx.songport",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "21:EA:DF:26:8C:72:F8:55:65:96:1A:60:45:BF:4B:E5:AB:AF:25:6D:68:0D:1E:0D:80:8D:93:ED:22:D3:50:32"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.xnotes",
         listOf(
             Hashes(
@@ -26894,6 +28732,20 @@ val internalVerificationInfoDatabase = setOf(
     ),
     InternalDatabaseVerificationInfo(
         "com.yahoo.mobile.client.android.search",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "D3:F1:FB:1B:2C:81:E0:96:E3:F5:80:9A:50:3A:FD:A0:CF:AF:56:B9:D3:9D:ED:C6:56:EE:26:60:AC:EF:61:4C"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.yahoo.mobile.client.android.yahoo",
         listOf(
             Hashes(
                 listOf(
@@ -27001,6 +28853,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "34:3D:A2:AD:BE:82:99:66:E6:73:3A:9B:BA:8D:FC:56:E2:90:B7:97:93:51:1B:AD:13:11:E2:EA:F2:FE:12:B3"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.youmusic.magictiles",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "3A:A9:A5:C7:FC:34:C7:C3:0A:A4:A8:A0:8C:7C:0F:61:6E:06:83:20:43:AD:D4:07:E9:64:71:51:67:2A:B8:79"
                 ),
                 false
             )
@@ -27261,6 +29127,35 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.zerodha.coin",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE,
+                    Source.HTTPS_VERIFIED_DOMAIN
+                ),
+                listOf(
+                    "52:12:44:23:C8:DE:2F:33:8A:F2:CB:A5:79:EB:58:D1:93:61:64:70:7F:2B:86:2A:94:05:8A:77:DA:01:4E:25"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.zerodha.kite3",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "8A:C4:9E:2A:CE:64:73:98:B8:98:EA:D0:20:0F:52:46:6D:95:71:48:96:B9:2E:8A:B4:CF:AF:4A:21:97:88:22"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.zhangke.fread",
         listOf(
             Hashes(
@@ -27397,6 +29292,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "59:03:68:B1:E3:29:90:14:EE:14:88:E1:28:C0:C7:71:4E:67:20:A2:62:D6:9B:80:7F:19:44:DF:A5:9C:63:9B"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.zumobi.msnbc",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "42:CC:36:09:92:C1:61:B4:6A:E9:47:47:13:F0:05:52:2C:FF:86:0C:CC:5F:DA:FB:DF:D7:47:1E:91:1E:ED:B2"
                 ),
                 false
             )
@@ -27662,6 +29571,15 @@ val internalVerificationInfoDatabase = setOf(
     InternalDatabaseVerificationInfo(
         "de.astubenbord.paperless_mobile",
         listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "06:AC:2A:81:FC:C9:24:03:44:58:54:66:3B:63:2E:98:C9:05:9F:85:E5:01:D8:A2:AF:91:AF:BC:81:3E:72:51"
+                ),
+                false
+            ),
             Hashes(
                 listOf(
                     Source.DIRECT_APK_LINK,
@@ -28616,6 +30534,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "de.knollfrank.extensionsformaps",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "45:C5:B9:2E:10:78:76:F5:8F:02:03:E7:95:DD:FB:01:7D:1F:D3:D1:72:62:8E:E3:CB:C1:47:0E:25:39:98:8E"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "de.komoot.android",
         listOf(
             Hashes(
@@ -29015,6 +30948,15 @@ val internalVerificationInfoDatabase = setOf(
                     "11:A4:CA:EE:0B:A3:EB:5A:35:2D:11:25:AB:D3:29:25:20:9E:89:60:15:A5:D9:CA:0F:D9:F8:2D:AE:20:4F:AA"
                 ),
                 false
+            ),
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "2E:69:58:3A:E9:0F:79:5F:33:C1:05:94:CD:83:92:2E:73:24:B5:DA:90:47:76:9D:53:38:B8:DF:F3:83:B8:97"
+                ),
+                false
             )
         )
     ),
@@ -29409,6 +31351,15 @@ val internalVerificationInfoDatabase = setOf(
         listOf(
             Hashes(
                 listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "6C:E3:EA:AD:25:6B:55:03:3E:54:75:26:45:6A:0C:88:EA:7D:75:95:0B:32:E0:EB:6A:BF:0E:7C:DA:B3:D1:FA"
+                ),
+                false
+            ),
+            Hashes(
+                listOf(
                     Source.FDROID
                 ),
                 listOf(
@@ -29523,6 +31474,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "CD:03:95:2F:93:FD:43:02:52:FF:8C:00:B7:90:A8:F2:EA:9C:17:49:0A:1F:15:F7:D7:D6:8A:03:A8:49:32:04"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "de.taymaerz.cubit",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "D5:75:14:D5:DA:29:8D:58:6C:E6:28:38:75:0E:C4:D4:8D:CE:13:D7:EA:2E:7E:2D:82:EA:1C:75:89:EA:A2:0D"
                 ),
                 false
             )
@@ -29651,6 +31617,15 @@ val internalVerificationInfoDatabase = setOf(
     InternalDatabaseVerificationInfo(
         "de.tutao.calendar",
         listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "0C:AC:8F:25:0C:32:84:88:99:07:69:4C:E3:D2:41:7A:06:79:70:10:DA:46:E4:CB:4B:7A:F5:3D:46:AF:60:42"
+                ),
+                false
+            ),
             Hashes(
                 listOf(
                     Source.DIRECT_APK_LINK,
@@ -30026,6 +32001,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "8E:D7:59:44:2C:64:92:FD:0B:49:2B:73:FB:C8:C0:C6:E4:5F:06:5F:C5:C1:11:E2:4A:4B:4C:93:59:81:A1:E2"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "dev.astraedus.nudge",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "16:42:98:10:9C:7B:19:5A:0D:EA:96:D0:17:69:4A:C5:B1:36:B5:2F:6E:16:5B:A4:17:D3:F3:F1:CD:92:C0:66"
                 ),
                 false
             )
@@ -30894,6 +32884,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "dev.safi.largetext",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "42:38:53:A0:BD:43:C7:8F:BA:7E:1E:36:E2:3F:AD:09:EB:1A:25:4C:43:1D:57:19:E1:A8:80:59:9D:E1:F0:75"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "dev.samuelq.gpx",
         listOf(
             Hashes(
@@ -31130,6 +33135,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "dev.vulcanlauncher",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "DA:45:4F:94:A5:9D:15:CB:8B:61:19:48:3D:05:CF:B9:71:A2:C6:1C:86:95:BA:5F:53:F8:0B:7C:9F:CA:A5:55"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "dev.xitee.sleeptimer",
         listOf(
             Hashes(
@@ -31258,6 +33278,37 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "D3:0C:83:F5:B4:60:05:A5:60:E1:85:15:97:AD:31:B4:D0:73:A9:81:98:65:0F:25:89:BB:8F:2C:68:8B:FF:7E"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "dk.cocode.parvaz",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "2A:3A:B8:8A:9C:9E:21:67:37:9C:4C:DB:FE:F8:D0:10:B6:A9:1F:A6:FF:EA:17:8B:15:7E:AA:60:BD:D0:DE:F1"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "dk.rpix.noter",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID,
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "A4:8A:93:B3:DC:B2:52:DB:AA:3B:A8:A9:C6:78:C3:EC:CA:D7:BB:FF:36:93:7C:8A:64:D5:95:EB:5B:2D:D4:FC"
                 ),
                 false
             )
@@ -31771,6 +33822,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "eu.mirkodi.bfpcalculator",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "2E:63:F1:11:A0:C8:39:C9:4B:14:70:28:4C:53:B0:B9:72:95:49:78:B4:60:D0:A5:F4:85:EF:A5:68:69:DB:FE"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "eu.novapost",
         listOf(
             Hashes(
@@ -31900,6 +33966,22 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "BB:2A:97:F5:61:53:35:C9:E5:7C:86:6F:1C:30:ED:4F:D7:D7:BD:DC:BC:BC:06:68:FE:93:A5:79:17:3D:3D:2D"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "eu.woshicado.circletoshare",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID,
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "45:4E:1A:49:73:0A:3D:AD:95:A9:08:D9:6E:42:50:3E:C9:47:28:AD:53:8B:02:AE:8D:4C:EC:53:82:BD:F6:36"
                 ),
                 false
             )
@@ -32243,6 +34325,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "fr.geovelo",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "77:B7:74:FA:C6:DA:18:B8:AA:80:DD:34:3C:3E:18:6D:89:CC:51:69:ED:BE:52:72:AA:12:55:A2:7E:DA:9E:1C"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "fr.gildasledrogoff.fwknop",
         listOf(
             Hashes(
@@ -32294,6 +34390,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "70:3E:46:99:37:74:4F:A0:0A:56:0E:B7:32:FA:96:88:BC:63:73:AF:21:E2:46:8E:A0:D2:3F:24:8E:A5:40:BB"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "fr.kooksession.app",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "C8:35:68:CF:12:E6:DD:03:81:FA:97:CD:64:17:27:44:FD:44:7B:50:76:76:E3:FD:60:4E:60:E1:26:D4:F3:0E"
                 ),
                 false
             )
@@ -32366,6 +34477,22 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "23:67:17:59:0B:FC:CB:D4:D8:9F:95:E1:0A:26:E9:D2:1C:FD:1A:CA:77:43:8F:05:52:FF:02:16:8F:D5:0B:F6"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "fr.s1m.share",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID,
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "4F:43:8F:ED:8F:B5:09:3A:C6:70:78:04:38:9E:29:3E:07:E1:4A:5D:78:FC:F4:1E:58:78:D6:E2:CA:81:39:A8"
                 ),
                 false
             )
@@ -32609,6 +34736,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "gov.va.mobileapp",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "04:0F:38:7B:1B:F0:11:D7:4D:2B:C4:B0:EC:AC:9C:A8:95:B9:7C:83:8E:B4:10:CF:EA:6A:C8:E4:E6:86:7A:25"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "gr.nikolasspyr.integritycheck",
         listOf(
             Hashes(
@@ -32721,6 +34862,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "D5:F6:99:F5:5B:E2:80:47:00:FF:00:9A:9E:16:18:B4:00:23:DD:A9:73:B8:3D:DE:AD:8E:9E:C3:31:DC:3D:3C"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "id.thony.android.quranlite",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "3F:C6:78:5E:62:06:60:9D:F5:6F:AF:30:1A:50:2B:53:9F:61:0B:BC:D1:36:A6:E2:03:BF:5C:4A:87:05:95:54"
                 ),
                 false
             )
@@ -33340,6 +35496,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "io.github.aedev.flow",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "43:22:29:4E:D4:CA:A2:D4:29:41:40:09:58:18:08:0F:FE:8A:CC:1F:BE:3C:DC:76:10:7D:F4:5C:52:86:BE:40"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "io.github.akarimarisa.tumblrdownloader",
         listOf(
             Hashes(
@@ -33430,6 +35601,51 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "io.github.antonkulaga.glucowatch",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "1C:92:CB:AE:CD:95:FD:EE:F8:69:58:4F:63:6D:02:18:0D:B2:2F:1E:36:39:12:D1:D0:96:AF:01:33:51:E6:D1"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "io.github.artcraftandroid.lightcraft",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "73:56:D5:8A:E3:44:6B:3E:6C:C4:57:D0:B9:90:17:00:37:6C:78:73:10:C9:DB:A1:4E:9C:11:86:65:88:EE:B5"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "io.github.artcraftandroid.pdfcraft",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "73:56:D5:8A:E3:44:6B:3E:6C:C4:57:D0:B9:90:17:00:37:6C:78:73:10:C9:DB:A1:4E:9C:11:86:65:88:EE:B5"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "io.github.bananguh.ErmChat",
         listOf(
             Hashes(
@@ -33498,6 +35714,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "86:CA:30:07:16:94:6F:72:47:C5:92:CB:E7:65:03:64:36:85:61:89:EC:94:85:83:3F:63:71:F1:E3:01:02:68"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "io.github.bropines.tailscaled",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "6B:E5:BE:F7:D0:C5:1E:B2:68:63:E6:E5:BB:82:B2:98:0A:E1:E0:FD:00:96:C1:55:24:CF:65:A8:BF:94:52:CB"
                 ),
                 false
             )
@@ -33595,6 +35826,22 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "io.github.chronosauros.contour",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID,
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "C8:C8:CA:EA:76:16:28:ED:9D:50:5F:F0:73:42:EE:5E:A0:D4:66:A4:AD:71:8D:0D:B0:77:42:2B:A3:F7:E6:01"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "io.github.customroutes.app",
         listOf(
             Hashes(
@@ -33666,6 +35913,22 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "EF:A5:CF:CA:B9:66:9D:DC:25:35:BB:40:C8:47:03:95:DB:58:7E:8B:FF:5A:7A:DF:CD:DD:8E:22:66:F1:59:F0"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "io.github.digitalvalut.logos",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID,
+                    Source.HTTPS_VERIFIED_DOMAIN
+                ),
+                listOf(
+                    "42:3E:30:94:89:0B:D7:EE:31:E4:43:8B:68:7B:F0:CC:DC:41:DB:A4:4A:2F:51:2E:BA:27:D7:E5:33:FE:E1:90"
                 ),
                 false
             )
@@ -33770,6 +36033,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "io.github.double77x.radioscout",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "31:A9:B5:F8:EA:74:7D:0D:D9:AD:9E:84:28:E2:7D:8A:6E:42:19:EC:DF:5A:88:D2:F2:8F:3F:4A:56:41:77:61"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "io.github.exclude0122.xivpn",
         listOf(
             Hashes(
@@ -33868,6 +36146,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "60:FE:EC:EC:8A:19:A7:08:49:21:18:7A:5F:41:E5:D0:E3:CD:E1:15:C2:73:8D:B0:B7:B7:A4:53:6A:49:31:A1"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "io.github.halilkhrmn.dpimech",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "DD:5E:5E:13:F1:0E:02:6A:49:4C:95:C7:E2:3A:0B:8F:CA:47:5A:F7:1C:71:0D:69:00:69:A3:24:95:ED:26:CA"
                 ),
                 false
             )
@@ -34066,6 +36359,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "io.github.jtrv.quickword",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "53:2B:66:65:53:56:62:4A:74:52:A9:8B:9C:C6:8B:3F:79:08:78:F7:8B:69:5A:74:D1:35:8C:C3:D0:E2:CC:0C"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "io.github.kennethchoinfosec.haven",
         listOf(
             Hashes(
@@ -34154,6 +36462,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "io.github.lunchwine.spacetraderclassic",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "40:19:B1:D2:3F:26:E0:D3:70:60:DC:9D:24:5F:E4:04:DC:52:47:91:3A:D0:FC:4E:2E:4F:17:D9:B7:8B:7B:26"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "io.github.melastore.stanza",
         listOf(
             Hashes(
@@ -34169,6 +36492,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "io.github.mgdx.potable",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "1A:60:E2:39:38:A4:3F:CC:DA:3C:30:46:B0:9A:94:0D:11:4D:A8:A9:86:DD:EE:DA:50:1A:D0:D3:03:E3:C8:2D"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "io.github.mgdx.rouelibre",
         listOf(
             Hashes(
@@ -34178,6 +36516,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "1D:E5:86:D6:80:F3:29:6F:2D:1A:A0:5D:D5:14:7F:D3:DE:18:7A:5D:A1:5A:1F:5D:88:7D:0A:82:A1:E6:ED:89"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "io.github.mgdx.sceau",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "DE:E8:10:5B:0B:0F:27:B4:44:B3:30:3E:0B:34:02:28:35:18:8D:49:D9:52:FF:25:42:FB:BC:05:79:27:43:4B"
                 ),
                 false
             )
@@ -34289,6 +36642,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "E2:40:9F:8C:F2:C1:6F:2A:4E:79:74:A2:F0:F5:BE:44:E1:D3:92:EC:55:76:19:B9:04:F7:4E:F6:00:E1:06:AA"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "io.github.nongfsq.usbdebugguard",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "AF:CE:E1:4B:04:B1:CB:3E:32:B2:F0:03:C1:2D:A1:B6:4E:0E:11:7D:05:BC:38:9F:CE:E2:26:C5:A9:E1:7E:6E"
                 ),
                 false
             )
@@ -34447,6 +36815,36 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "72:63:C0:BF:CE:95:B6:25:83:95:98:B0:1F:DC:C6:95:C0:4C:DB:E6:DD:4F:A3:4A:02:A2:D3:AD:25:22:C2:46"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "io.github.revocx35.npmmobile",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "16:99:09:9A:8E:63:DC:33:2A:26:81:F3:EB:A2:0B:CD:E1:58:40:BD:46:D1:88:26:BA:1A:ED:CB:49:3D:9C:64"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "io.github.revocx35.walmobile",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "A6:A8:45:C2:0C:C6:F4:3A:9C:90:5F:9B:DF:83:7A:19:D5:09:BB:86:F5:C9:E5:C1:36:60:92:43:5C:8F:37:19"
                 ),
                 false
             )
@@ -34758,6 +37156,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "io.github.tima22814.retromusic",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "D2:D2:C0:4B:7A:62:D5:B7:84:73:3C:3D:DD:35:9F:4C:D0:D1:AA:D2:94:5D:20:8E:AA:A5:BC:58:B4:C5:69:AE"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "io.github.tommygeenexus.usbdonglecontrol",
         listOf(
             Hashes(
@@ -34937,6 +37350,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "io.github.yazanj082.momiji",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "D0:E5:EF:0D:66:27:E1:17:7B:7A:CB:9F:F1:C1:28:86:95:77:0B:F2:FE:BD:60:71:15:47:9B:7B:B7:C9:C5:B8"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "io.gitlab.libre_librivox_listener",
         listOf(
             Hashes(
@@ -34945,6 +37373,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "5A:23:99:44:CC:A0:F2:45:13:03:BD:03:15:88:DD:0D:D0:BC:63:F1:17:83:E6:2F:39:B7:9A:A3:7B:D5:F0:7C"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "io.gitlab.maik3531.magnolienotes",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "AE:09:66:D5:D5:76:AC:98:B2:D2:B8:44:AC:A1:33:81:5C:FD:D0:32:4E:A2:0A:F9:ED:E5:3F:0D:B9:9F:00:8A"
                 ),
                 false
             )
@@ -35008,6 +37451,15 @@ val internalVerificationInfoDatabase = setOf(
                     "11:19:4B:A8:09:B4:2D:DF:0E:1A:7D:EC:68:42:A5:9C:7F:F1:11:9C:54:82:E9:5F:EB:FF:D5:C6:01:4D:AA:5A"
                 ),
                 false
+            ),
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "17:48:52:50:A0:3A:0F:2B:3F:29:2A:05:4F:59:5A:9E:79:4B:EE:F8:0C:F9:10:F7:B3:BB:B8:09:8A:BF:6D:50"
+                ),
+                false
             )
         )
     ),
@@ -35049,6 +37501,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "F7:30:C4:68:C3:3F:4D:E8:EC:5B:69:17:92:03:99:16:9C:CD:EF:26:64:DE:F8:6F:FC:4F:0D:BE:01:53:5B:F5"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "io.meduza.meduza",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE,
+                    Source.HTTPS_VERIFIED_DOMAIN
+                ),
+                listOf(
+                    "CC:85:57:01:81:AF:DB:21:0A:78:B4:94:EC:F1:ED:1B:3F:9F:A0:27:BD:AF:7A:B9:14:FA:AA:83:B6:F3:7A:46"
                 ),
                 false
             )
@@ -35180,6 +37647,15 @@ val internalVerificationInfoDatabase = setOf(
                     "4F:BD:DD:75:06:50:73:63:4B:D5:3D:26:6F:C4:3E:7C:61:6E:40:F4:A4:48:BB:DA:2F:AF:60:D7:65:EB:3A:0E"
                 ),
                 false
+            ),
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "E2:17:25:56:80:8F:47:FE:47:27:39:C8:36:E8:C1:B2:AB:37:45:FA:67:24:05:1F:1E:D1:7A:4C:DD:83:E1:9B"
+                ),
+                false
             )
         )
     ),
@@ -35258,6 +37734,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "4E:C5:1A:CD:06:D3:F9:E7:95:07:C9:14:EF:15:E2:C0:9A:18:24:9A:82:AF:90:64:FF:04:95:F9:26:F9:3D:D4"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "io.strongapp.strong",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "3C:A9:43:D6:8D:E8:E7:37:A6:04:C8:1B:BB:C4:72:D0:9B:BF:BE:B7:61:8C:36:5F:4B:B5:7C:99:5A:C0:DD:47"
                 ),
                 false
             )
@@ -35576,6 +38066,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "it.trenirt",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "6D:C3:22:4C:91:BF:51:B3:4B:9B:5C:9C:73:8A:1A:EC:9B:A0:05:CB:58:51:6D:0F:CB:91:B8:52:DA:9F:7B:EE"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "jdm.apps.cryptotracker",
         listOf(
             Hashes(
@@ -35784,6 +38289,34 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "EE:16:65:5F:C0:4D:22:82:40:04:BE:97:65:7A:9E:7C:CA:C3:DD:49:82:F0:49:18:87:02:DE:D5:2C:DA:21:26"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "jp.nonbili.noutube",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "75:80:76:54:FE:0A:95:23:97:95:1E:50:68:BE:3A:BA:FC:54:70:4D:3C:49:52:29:51:F1:04:97:A2:C9:15:55"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "jp.or.nhk.nhkworld.tv",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "84:88:CE:F8:71:B6:53:F1:90:48:1E:6D:32:80:1D:94:2E:B0:E3:A9:36:61:4E:EA:DB:2B:F5:AE:75:08:07:B7"
                 ),
                 false
             )
@@ -36140,6 +38673,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "me.knighthat.kreate",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "1B:D0:3A:8D:E5:DF:4D:BD:7F:AD:DB:81:B9:F2:AA:F5:56:81:A5:84:A9:3D:6F:B4:7E:9A:5C:CC:73:6E:F7:AC"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "me.lecaro.breakout",
         listOf(
             Hashes(
@@ -36162,6 +38709,15 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "00:6A:FF:63:E6:03:9B:1B:A2:B6:80:2A:3A:E1:5D:C4:A5:55:4D:5C:2D:BF:66:DD:DB:C0:38:60:25:18:F5:F5"
+                ),
+                false
+            ),
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "46:55:BC:D6:60:D0:62:37:88:20:D4:F9:3F:57:AB:16:4B:9E:F7:67:B4:47:46:2D:05:D2:D2:C4:28:91:EC:D1"
                 ),
                 false
             ),
@@ -36648,6 +39204,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "money.fold.marble",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "8F:14:6F:A6:4D:89:AE:A8:CF:E0:98:E8:D1:EA:AD:83:8D:83:8D:8C:6A:29:13:C4:DB:43:3C:3E:A5:CF:5A:B1"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "montafra.beam",
         listOf(
             Hashes(
@@ -36755,6 +39325,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "A8:3C:1C:E4:1F:47:0D:D9:E5:2F:B5:66:A5:5C:F0:E1:DA:FF:29:B4:9A:AA:B8:BC:46:41:22:40:56:C7:B5:24"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "name.monwf.customiuizer",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "0B:EC:10:8C:CF:AB:D3:80:75:3D:2E:D6:80:90:39:8D:DF:E4:36:D4:7D:67:BD:B0:BB:50:C9:69:B8:0F:C6:A1"
                 ),
                 false
             )
@@ -37212,6 +39796,16 @@ val internalVerificationInfoDatabase = setOf(
                     "1B:0B:E4:F0:9E:70:65:75:19:2C:0A:6C:A2:3A:EE:6C:5C:40:9D:E5:A6:47:DB:F7:9B:8B:EB:DC:12:8C:2D:62"
                 ),
                 false
+            ),
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE,
+                    Source.HTTPS_VERIFIED_DOMAIN
+                ),
+                listOf(
+                    "FD:0C:2C:82:EE:EC:E5:12:34:C3:7B:AC:32:85:FC:98:68:7A:41:33:6F:65:B5:3B:B5:9A:43:DE:62:B5:FD:F5"
+                ),
+                false
             )
         )
     ),
@@ -37325,6 +39919,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "net.nhiroki.bluelineconsole",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "77:42:4A:3D:EA:34:4B:B3:3B:89:33:2C:F6:D9:6D:7C:E1:11:40:74:83:B4:B8:D3:B1:6F:1F:0D:1E:A0:64:D3"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "net.nymtech.nymvpn",
         listOf(
             Hashes(
@@ -37348,6 +39957,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "B5:EB:FB:C9:7C:0E:86:09:DB:5C:8D:05:73:1A:FB:A7:EC:37:E2:C8:3D:D1:75:1C:98:D6:0D:04:72:10:17:11"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "net.one97.paytm",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "6C:C2:6C:FC:E7:EF:3E:83:91:02:D1:9D:A8:3B:E4:CA:A8:55:12:0B:35:1D:94:92:87:D0:5A:06:A2:EA:65:CA"
                 ),
                 false
             )
@@ -37469,6 +40092,36 @@ val internalVerificationInfoDatabase = setOf(
         listOf(
             Hashes(
                 listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "08:D4:69:17:A8:18:AD:0C:47:97:33:B4:58:AC:B7:48:8A:4C:C3:9F:0A:5A:20:CC:C6:A3:91:81:B2:FB:8F:55"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "net.pgaskin.remotedesktop.realvnc",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "08:D4:69:17:A8:18:AD:0C:47:97:33:B4:58:AC:B7:48:8A:4C:C3:9F:0A:5A:20:CC:C6:A3:91:81:B2:FB:8F:55"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "net.pgaskin.remotedesktop.rustdesk",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
                     Source.FDROID
                 ),
                 listOf(
@@ -37872,6 +40525,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "nl.knmi.weer",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "2B:FE:40:CE:5D:82:2D:6E:A6:A2:86:FE:63:C1:B9:FA:20:32:F6:22:27:5E:E0:84:71:37:6F:D5:E1:83:8D:AF"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "nl.kpn.mijn",
         listOf(
             Hashes(
@@ -38057,6 +40724,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "no.nrk.yr",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "80:BE:6C:C2:60:B0:47:E5:F3:89:AC:E3:5F:7E:18:92:F5:74:E8:FE:78:D9:F8:DB:97:75:B5:F5:54:E7:E8:1E",
+                    "D0:89:50:3A:8C:A2:3D:1A:79:67:62:F0:7D:1D:D4:D2:D7:E4:E2:A1:B9:FA:29:D1:13:CE:48:E9:29:97:0B:1E"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "no.sparebank1.mobilbank",
         listOf(
             Hashes(
@@ -38164,6 +40846,22 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "CE:3C:E7:92:A7:65:42:7E:E0:6A:D6:BC:33:28:75:E5:0D:32:E2:26:A5:79:14:75:76:1D:D3:86:C7:F3:47:5D"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "nz.eloque.quits",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID,
+                    Source.HTTPS_VERIFIED_DOMAIN
+                ),
+                listOf(
+                    "23:F2:05:A9:19:B0:8F:F7:29:BA:E4:21:51:22:47:D9:FF:0E:FC:16:8B:21:A0:1F:A4:C7:47:C1:8A:A9:8B:47"
                 ),
                 false
             )
@@ -38586,6 +41284,37 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "97:75:9F:60:C7:8F:DF:80:91:51:0F:3F:8F:FB:E3:D5:C3:6D:FB:26:AA:1F:F6:FE:00:43:89:19:04:B9:BA:7D"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "org.c3lingo.audio",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID,
+                    Source.GOOGLE_PLAY_STORE,
+                    Source.HTTPS_VERIFIED_DOMAIN
+                ),
+                listOf(
+                    "A8:CB:02:01:AD:33:A0:28:FD:C4:3C:F2:99:5C:62:FE:E7:E2:6B:16:D4:63:2C:1D:5E:F0:49:3E:8D:C8:38:A9"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "org.c3pool.c3pool_app",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "7F:E9:C1:F9:88:32:32:AB:C3:63:C5:97:60:50:DD:65:E7:DE:44:6F:42:98:58:32:B3:AA:FA:FE:CE:56:4F:B5"
                 ),
                 false
             )
@@ -39041,6 +41770,22 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "org.evsyukov.shareding",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID,
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "36:93:CA:80:CB:FC:0D:7B:30:A4:03:F4:9C:25:63:7D:78:B1:2D:1A:19:6B:DE:C3:98:F4:13:FB:56:A8:65:7E"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "org.exbin.bined.editor.android",
         listOf(
             Hashes(
@@ -39105,6 +41850,15 @@ val internalVerificationInfoDatabase = setOf(
     InternalDatabaseVerificationInfo(
         "org.fcitx.fcitx5.android",
         listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "06:53:6F:F6:E8:76:C0:14:E1:4B:44:6F:61:FA:2B:80:9E:06:67:39:A1:D1:17:0D:0A:7A:89:88:4C:48:00:33"
+                ),
+                false
+            ),
             Hashes(
                 listOf(
                     Source.DIRECT_APK_LINK,
@@ -39449,6 +42203,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "org.fsociety.vernet",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "B0:47:18:2C:87:24:CB:48:DD:0B:87:83:6C:25:B2:9A:9C:87:63:E7:3C:9E:05:30:AC:96:F4:30:5B:FD:DE:AC"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "org.futo.inputmethod.latin",
         listOf(
             Hashes(
@@ -39595,6 +42363,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "FF:ED:27:78:FF:07:37:1E:63:67:B6:DC:F5:D7:C1:32:7C:57:FF:71:58:B8:44:40:29:18:2A:9A:A2:DD:70:85"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "org.howwefeel.moodmeter",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE,
+                    Source.HTTPS_VERIFIED_DOMAIN
+                ),
+                listOf(
+                    "AA:5D:E3:E7:C4:41:09:C4:88:24:9E:96:9B:3F:62:3E:91:8E:CB:EE:89:71:93:60:FB:AA:A3:11:59:D8:74:7B"
                 ),
                 false
             )
@@ -39824,6 +42607,15 @@ val internalVerificationInfoDatabase = setOf(
         listOf(
             Hashes(
                 listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "1C:B7:C6:2F:65:30:13:83:71:1F:C1:56:04:4A:2C:1D:BE:67:E0:B4:30:C8:F8:C6:9A:D4:32:DE:AF:2D:91:DA"
+                ),
+                false
+            ),
+            Hashes(
+                listOf(
                     Source.DIRECT_APK_LINK,
                     Source.FDROID,
                     Source.FDROID_IZZYONDROID
@@ -39906,6 +42698,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "DB:FC:7B:D3:03:41:A6:56:29:7A:C9:75:50:BB:0D:6E:A6:BB:01:51:1F:6F:D3:35:97:39:B7:AB:BA:11:80:A6"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "org.justquran.app",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "44:4D:CE:87:D6:18:86:FA:CE:33:CC:73:3A:D7:3E:2E:89:93:BA:91:FB:B5:23:58:A8:CC:0B:D4:18:68:69:71"
                 ),
                 false
             )
@@ -40029,6 +42836,22 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "6D:FB:FC:62:E1:65:87:A7:8A:A2:D9:58:5A:E9:BB:7F:69:73:C2:BF:84:03:4B:7B:90:10:1A:40:14:09:F5:AA"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "org.kochka.android.weightlogger",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID_IZZYONDROID,
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "4B:ED:4B:97:2F:DC:DA:BD:8B:F1:37:72:42:CA:F6:B1:07:F1:78:6E:B5:D0:F2:A8:11:60:32:9D:8F:66:98:62"
                 ),
                 false
             )
@@ -40442,6 +43265,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "org.npr.android.news",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "54:A9:CF:E9:72:F1:13:A8:55:B4:1C:65:80:96:D0:C5:8E:EA:2F:D7:97:13:81:EB:5E:43:D8:1E:01:E7:4F:40"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "org.nqmgaming.aneko",
         listOf(
             Hashes(
@@ -40701,6 +43538,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "org.prauga.messages",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "B8:BF:A2:2A:BA:CB:FF:2E:62:A4:B3:B3:9F:49:C7:04:C9:3E:0F:B0:70:32:E8:F3:0B:F3:C7:BA:DC:A2:D9:DA"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "org.primftpd",
         listOf(
             Hashes(
@@ -40773,6 +43625,15 @@ val internalVerificationInfoDatabase = setOf(
     InternalDatabaseVerificationInfo(
         "org.purplei2p.i2pd",
         listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "12:F9:A5:80:1B:C2:3C:D1:E1:01:1F:E3:EF:13:0F:9D:11:97:F1:8B:FD:60:73:0A:D2:27:CF:C2:0E:73:D0:A8"
+                ),
+                false
+            ),
             Hashes(
                 listOf(
                     Source.DIRECT_APK_LINK
@@ -40882,6 +43743,15 @@ val internalVerificationInfoDatabase = setOf(
     InternalDatabaseVerificationInfo(
         "org.schabi.newpipe",
         listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "96:4D:FA:41:8E:66:39:01:10:B0:C0:61:A0:49:7C:BB:D7:39:5B:8B:25:26:BE:E4:DE:CE:95:59:7E:B5:E9:D4"
+                ),
+                false
+            ),
             Hashes(
                 listOf(
                     Source.FDROID,
@@ -41288,6 +44158,35 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "org.un.mobile.news",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "00:E9:31:8B:00:0E:D1:19:B3:7A:AE:F4:C1:A9:6F:C6:85:5F:70:AD:68:8B:66:A0:87:39:1E:4C:FE:90:3C:D2"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "org.underfoot",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "E1:68:29:8F:D1:2D:62:4B:6D:26:06:82:E7:72:72:0C:A5:E6:73:E9:91:67:71:C8:B6:30:49:1E:68:BE:29:17"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "org.unifiedpush.distributor.nextpush",
         listOf(
             Hashes(
@@ -41298,6 +44197,15 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "4D:77:EB:02:F1:66:55:9E:43:B2:A3:B3:4E:86:1D:62:8C:CC:EE:CB:F7:65:3E:E1:38:70:97:1B:25:E1:75:F0"
+                ),
+                false
+            ),
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "BE:6B:68:16:67:94:4B:E9:1A:62:BC:0F:05:20:0C:5F:CB:9B:C7:76:A3:A9:0B:5B:67:EE:0B:9B:9B:06:3D:B4"
                 ),
                 false
             )
@@ -41672,6 +44580,15 @@ val internalVerificationInfoDatabase = setOf(
                     "61:05:14:5F:84:E5:CB:D6:97:F0:F6:E1:2C:97:77:04:2E:9B:2D:B6:67:A7:FF:0D:A4:12:F6:74:35:31:6D:D8"
                 ),
                 false
+            ),
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "7F:24:3D:A1:29:3C:36:80:6E:8C:D3:7D:1F:61:A0:E3:17:32:2D:55:DC:49:55:4A:38:B9:7E:B2:CC:AE:C8:DC"
+                ),
+                false
             )
         )
     ),
@@ -41757,6 +44674,15 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "38:DA:7C:14:27:90:C4:46:AF:A3:50:24:D5:8B:DC:FD:57:2B:B7:3F:83:D3:38:18:4D:EA:02:EA:C4:34:47:11"
+                ),
+                false
+            ),
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "49:FA:0D:D9:90:CD:68:87:75:45:B6:61:36:0F:05:38:24:5C:79:1E:5B:8B:53:84:A5:4F:40:DE:01:3D:AD:FB"
                 ),
                 false
             )
@@ -42440,6 +45366,22 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "ru.netstatus.app",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID,
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "58:44:D6:44:B8:93:D2:99:A5:9C:F2:CC:DC:97:93:7E:DD:CA:DC:B6:35:C4:AF:EB:D8:D2:B3:C0:F7:E9:09:33"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "ru.ozon.app.android",
         listOf(
             Hashes(
@@ -42975,6 +45917,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "site.warpnet.warpdroid",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "EA:BD:D6:1E:5B:CB:D6:61:5A:3F:54:97:7C:06:64:6C:0F:54:22:D8:45:D3:7C:81:82:86:B7:D3:42:85:DF:EC"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "sk.styk.martin.apkanalyzer",
         listOf(
             Hashes(
@@ -43093,6 +46050,21 @@ val internalVerificationInfoDatabase = setOf(
     ),
     InternalDatabaseVerificationInfo(
         "space.subread.anki",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "E4:6F:72:EF:28:C7:94:89:CA:D0:F1:EE:E6:0C:BF:7F:D3:F2:9B:5B:FF:1B:B1:D8:2B:AB:1E:30:42:7F:F4:4F"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "space.subread.app",
         listOf(
             Hashes(
                 listOf(
@@ -43307,6 +46279,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "tech.mmarca.openwatch",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "74:63:D9:C8:60:F0:0C:E9:0C:B9:17:36:75:A0:D5:01:56:87:71:0C:BF:A7:12:A6:42:F0:33:46:3C:42:A0:CE"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "tech.techlore.plexus",
         listOf(
             Hashes(
@@ -43475,6 +46462,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "tv.cleanyour.app",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "EA:F7:AF:38:67:BB:29:FF:4B:B0:38:85:48:42:C9:3F:42:FF:E4:19:8A:08:7E:61:1C:B1:8F:92:52:01:CD:65"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "tv.plex.labs.plexamp",
         listOf(
             Hashes(
@@ -43555,6 +46557,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "73:D1:A0:F7:86:D5:BF:FC:1A:12:A1:B4:D8:CD:08:B3:D7:71:3D:2B:0B:2E:BD:87:6F:4B:11:16:97:49:2F:20"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "uk.co.arrivabus",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "07:19:6C:BC:BB:21:AF:80:DF:E9:D2:A1:B3:5C:B1:29:72:40:6E:30:39:EC:B6:EE:62:E1:AA:42:AE:74:A8:92"
                 ),
                 false
             )
@@ -43718,6 +46734,21 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "us.materialio.app",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID_IZZYONDROID
+                ),
+                listOf(
+                    "88:1C:34:69:CB:54:9C:F6:EF:4A:57:5E:D7:08:77:2F:D5:92:4E:96:2F:39:0A:F2:BB:8C:BB:5D:59:F7:7B:09"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "us.mitene",
         listOf(
             Hashes(
@@ -43851,6 +46882,21 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "B2:6E:9A:22:C1:A4:0C:5F:8B:D2:BB:5B:A9:E8:63:9F:78:35:C1:CA:98:6E:96:07:E2:40:BE:ED:DB:D9:F7:1F"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "wiki.asaf.wikisayit",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.FDROID
+                ),
+                listOf(
+                    "63:31:F6:8E:FF:E9:4C:F4:82:D5:61:32:6D:22:ED:34:70:F2:9F:F5:DA:15:E5:3F:F1:BA:63:17:3C:C9:AA:63"
                 ),
                 false
             )
