@@ -6815,6 +6815,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.bol.shop",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "D3:37:83:D8:B8:27:BA:6D:59:F8:93:7A:9F:40:81:E1:9B:AB:A7:69:EF:FD:FB:5B:EE:F7:2B:70:16:6A:2A:E3"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.bolindadigital.BorrowBoxLibrary",
         listOf(
             Hashes(
@@ -15923,6 +15937,36 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "AD:29:A3:4B:6D:13:8B:15:7F:03:DE:CB:22:70:02:05:DD:89:51:C6:0E:F6:6A:E0:99:CC:D6:B6:BE:97:15:8C"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.icemobile.albertheijn",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "28:46:DA:5A:3A:B1:B1:A6:AF:27:63:18:C8:FF:1F:55:07:3E:6B:FC:96:73:B9:5D:FA:A0:C5:6C:F2:1F:3C:D3",
+                    "86:35:E5:CD:6E:4E:61:BF:18:44:6D:3C:A7:8E:25:C1:15:B3:5A:D9:91:6C:2B:6F:87:E8:A8:BE:7A:82:89:1C",
+                    "C6:24:B8:B1:77:1B:1B:72:0E:CB:CA:E0:24:63:A9:76:8F:F3:33:FA:A2:E4:E7:FB:5C:21:05:35:6E:B4:C7:45"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.icemobile.jumboclient",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "88:94:76:F4:75:51:31:06:5F:D8:D3:9B:C7:1E:B4:D6:15:19:86:BF:30:1A:CA:2C:0F:C7:D5:03:BA:01:D7:B8"
                 ),
                 false
             )
@@ -35288,6 +35332,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "eu.coolblue.shop",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "DA:67:E6:12:CA:21:53:3F:55:B8:9E:83:CA:5D:EE:71:BF:0B:90:D0:37:C0:6E:A5:EC:49:A5:6F:1B:35:13:5D"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "eu.darken.apl",
         listOf(
             Hashes(
@@ -42578,6 +42636,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "A2:02:00:4A:61:2F:F4:2A:C0:FC:56:25:0A:7B:C2:62:B7:28:C8:C6:AE:8B:9A:5D:89:6F:50:00:B2:47:E4:79"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "nl.dirk.app",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "8A:F3:5E:10:AB:0C:11:9B:76:23:F7:AC:13:31:06:50:C9:C0:64:32:AC:7B:3D:3A:32:B5:14:A4:47:FD:B5:F2"
                 ),
                 false
             )
