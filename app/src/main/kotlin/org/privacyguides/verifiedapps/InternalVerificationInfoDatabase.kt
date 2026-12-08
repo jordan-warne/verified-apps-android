@@ -31,6 +31,7 @@ enum class Source(val displayName: String) {
     GOOGLE_PIXEL_OS("Google Pixel OS"),
     GOOGLE_PLAY_STORE("Google Play"),
     HTTPS_VERIFIED_DOMAIN("HTTPS Verified Domain"),
+    TRIPLEBIT_APPS("Triplebit Apps"),
     VERIFIED_APPS("Verified Apps"),
     WEBSITE("App's Website"),
 }
@@ -11560,6 +11561,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.finazzi.distquake",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "D3:18:43:09:2B:31:8A:79:46:58:14:DC:99:09:DD:3E:6B:C9:33:BE:14:AE:0C:16:67:AB:98:93:60:21:02:97"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.finch.finch",
         listOf(
             Hashes(
@@ -20289,6 +20304,16 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "E2:F3:91:85:31:50:95:61:1B:23:F9:60:2C:EF:63:32:A8:9D:B8:96:0E:E7:6A:45:FB:41:EE:EF:49:75:D9:5D"
+                ),
+                false
+            ),
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "E2:F3:91:85:31:50:95:61:1B:23:F9:60:2C:EF:63:32:A8:9D:B8:96:0E:E7:6A:45:FB:41:EE:EF:49:75:D9:5D",
+                    "E3:91:B8:49:05:56:F1:06:6D:25:F5:5A:93:A3:8B:98:9D:58:15:45:03:2C:60:EB:AB:99:B3:7B:EE:2F:DC:28"
                 ),
                 false
             )
@@ -34355,6 +34380,38 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "dev.jonaharagon.fortress",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.DNS_VERIFIED_DOMAIN,
+                    Source.TRIPLEBIT_APPS
+                ),
+                listOf(
+                    "33:71:84:DC:BA:CD:1B:90:EB:C3:A7:7C:51:12:39:CD:42:3D:9C:6C:88:DC:EF:51:B1:20:89:C2:03:C3:82:D6"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "dev.jonaharagon.freighter",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.DNS_VERIFIED_DOMAIN,
+                    Source.TRIPLEBIT_APPS
+                ),
+                listOf(
+                    "33:71:84:DC:BA:CD:1B:90:EB:C3:A7:7C:51:12:39:CD:42:3D:9C:6C:88:DC:EF:51:B1:20:89:C2:03:C3:82:D6"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "dev.kaleve.nonius",
         listOf(
             Hashes(
@@ -45251,6 +45308,15 @@ val internalVerificationInfoDatabase = setOf(
                     "15:FA:52:78:85:F7:04:21:10:30:4D:1A:F0:08:81:07:27:09:BD:38:E9:84:2C:AF:9C:D8:9E:08:06:1C:5E:52"
                 ),
                 false
+            ),
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "20:69:1F:D0:EE:8A:76:29:CB:9F:9B:90:8E:DD:3B:F7:02:2C:7F:6B:A7:B6:48:1F:C4:E9:DA:FB:2C:A0:60:E1"
+                ),
+                false
             )
         )
     ),
@@ -45791,7 +45857,8 @@ val internalVerificationInfoDatabase = setOf(
                     Source.DIRECT_APK_LINK,
                     Source.DNS_VERIFIED_DOMAIN,
                     Source.FDROID_IZZYONDROID,
-                    Source.F_DROID_PRIVACYGUIDES_GITHUB_IO
+                    Source.F_DROID_PRIVACYGUIDES_GITHUB_IO,
+                    Source.TRIPLEBIT_APPS
                 ),
                 listOf(
                     "40:5C:6B:D2:CA:7C:3A:AE:8F:46:3C:6F:8B:55:BC:F0:DD:AC:43:1C:5E:D8:EA:FF:65:D1:06:C9:81:7A:20:7F"
@@ -46355,6 +46422,22 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "4E:E4:1F:0E:EF:8C:C6:E6:30:E0:F7:34:46:85:BD:FE:55:55:7B:D4:50:E3:E7:77:82:69:93:CB:1D:7C:61:A6"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "org.triplebit.apps",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.DIRECT_APK_LINK,
+                    Source.DNS_VERIFIED_DOMAIN,
+                    Source.TRIPLEBIT_APPS
+                ),
+                listOf(
+                    "EC:F1:BF:73:9F:EA:96:43:38:D6:DA:76:86:52:26:5E:A5:A7:BB:38:21:13:09:B9:4C:C1:FA:77:33:22:05:82"
                 ),
                 false
             )
