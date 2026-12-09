@@ -11733,6 +11733,20 @@ val internalVerificationInfoDatabase = setOf(
         )
     ),
     InternalDatabaseVerificationInfo(
+        "com.evertechsandbox",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.GOOGLE_PLAY_STORE
+                ),
+                listOf(
+                    "65:EA:5D:5B:BF:F3:B8:A0:B7:7C:F2:A8:E4:12:F7:C1:B6:93:8C:BA:1C:6E:1A:25:9A:16:06:BA:BB:F0:19:71"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
         "com.everydollar.android",
         listOf(
             Hashes(
@@ -29592,6 +29606,20 @@ val internalVerificationInfoDatabase = setOf(
                 ),
                 listOf(
                     "74:E0:55:A5:1A:BB:CB:06:1B:D8:A6:97:50:AD:B0:1A:6D:6F:7A:4E:9E:F1:64:50:5D:1C:6F:B0:38:1E:28:87"
+                ),
+                false
+            )
+        )
+    ),
+    InternalDatabaseVerificationInfo(
+        "com.tachibana.downloader",
+        listOf(
+            Hashes(
+                listOf(
+                    Source.FDROID
+                ),
+                listOf(
+                    "D5:86:07:D4:CF:D4:25:AA:D1:C0:2E:8A:61:16:8A:72:4D:EC:82:7A:53:4F:1D:A8:15:52:CB:45:15:C5:71:EA"
                 ),
                 false
             )
